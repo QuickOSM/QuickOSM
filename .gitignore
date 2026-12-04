@@ -11,6 +11,9 @@
 # pytest-qgis
 .qgis-settings/
 
+# make qgis-desktop
+.qgis-profiles/
+
 # Data
 *.osm
 
