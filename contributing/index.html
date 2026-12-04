@@ -914,10 +914,15 @@ make<span class="w"> </span>tests
 </code></pre></div></td></tr></table></div>
 <ul>
 <li>For panels, you can find a quick diagram in the <code>doc</code> folder.</li>
-<li>For tests, they are written with <code>unittest</code> and launched with <code>pytest</code>.
-  The QGIS application, a fake <code>iface</code> and the Processing provider are set up in <code>QuickOSM/test/conftest.py</code>.</li>
+<li>For tests, they are launched with <code>pytest</code>, with the <a href="https://github.com/osgeosuomi/pytest-qgis">pytest-qgis</a>
+  and <a href="https://pytest-qt.readthedocs.io">pytest-qt</a> plugins (<code>requirements/test.txt</code>).
+  pytest-qgis sets up the QGIS application and a stubbed <code>iface</code>, the QuickOSM Processing provider is registered
+  in <code>tests/conftest.py</code>. New tests should be written as pytest functions, using fixtures such as
+  <code>qtbot</code> or <code>qgis_iface</code>. Older tests are still <code>unittest</code> classes.</li>
 <li>They are launched on GitHub Actions, you can check the <a href="https://github.com/QuickOSM/QuickOSM/actions/workflows/ci.yml">CI status</a> on each commits and pull requests.</li>
-<li>You can launch them locally:<ul>
+<li>
+<p>You can launch them locally:</p>
+<ul>
 <li><code>make tests</code> using Docker, with QGIS 3.44 by default.<ul>
 <li>Another QGIS version can be used, with any <code>qgis/qgis</code> tag available on <a href="https://hub.docker.com/r/qgis/qgis/tags">Docker Hub</a>: <code>make tests QGIS_VERSION=4.2</code>.</li>
 <li>Or step by step: <code>make start_tests</code>, then <code>make run_tests</code> as many times as needed, then <code>make stop_tests</code>.</li>
@@ -925,19 +930,15 @@ make<span class="w"> </span>tests
 <li>If you are using docker, do not forget to update your image from time to time <code>docker pull qgis/qgis:latest</code>.</li>
 </ul>
 </li>
-<li>With <code>python3 -m pytest QuickOSM/test</code>, from a Python environment where <code>qgis</code> and <code>processing</code> can be imported.</li>
-<li>From QGIS Desktop, in the Python console, if <code>pytest</code> is installed in the QGIS Python environment:</li>
+<li>With <code>python3 -m pytest</code>, from a Python environment where <code>qgis</code> can be imported,
+   after <code>pip install -r requirements/test.txt</code>.</li>
 </ul>
 </li>
-</ul>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">qgis.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">plugins</span>
-
-<span class="n">plugins</span><span class="p">[</span><span class="s1">'QuickOSM'</span><span class="p">]</span><span class="o">.</span><span class="n">run_tests</span><span class="p">()</span>  <span class="c1"># or run_tests('-k', 'processing')</span>
-</code></pre></div></td></tr></table></div>
-<ul>
-<li>Some tests are using internet (Nominatim, Overpass), they can fail if these servers are down.</li>
+<li>
+<p>Tests don't need internet: Nominatim responses are saved in <code>tests/data/nominatim</code> and Overpass is replaced
+    by a local server. A few tests checking the real servers are marked with <code>internet</code> and are not launched by
+    default, use <code>-m internet</code> to launch them, e.g. <code>cd .docker &amp;&amp; ./exec.sh -m internet</code>.</p>
+</li>
 </ul>
 <h2 id="documentation">Documentation<a class="headerlink" href="#documentation" title="Permanent link">#</a></h2>
 <p><a href="https://github.com/QuickOSM/QuickOSM/actions/workflows/publish-doc.yml"><img alt="Documentation 📚" src="https://github.com/QuickOSM/QuickOSM/actions/workflows/publish-doc.yml/badge.svg" /></a></p>
