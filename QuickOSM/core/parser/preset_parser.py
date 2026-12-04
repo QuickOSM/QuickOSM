@@ -3,7 +3,6 @@
 import collections as col
 import json
 import logging
-import os
 import re
 import xml.dom.minidom as xml  # nosec
 
@@ -179,8 +178,7 @@ class PresetsParser:
         with open(old_couple_file, encoding='utf8') as json_file:
             data = json.load(json_file)
 
-        if not os.getenv('CI'):
-            items['old_file'] = data
+        items['old_file'] = data
 
         key = []
         for item in items:
