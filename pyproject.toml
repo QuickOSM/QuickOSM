@@ -36,11 +36,18 @@ translation_languages = [
     "zh_TW",
 ]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Tests using internet are launched only on demand, with `-m internet`
+addopts = '-m "not internet"'
+markers = [
+    "internet: the test is using internet, with the real Nominatim or Overpass servers",
+]
+
 [tool.ruff]
 line-length = 115
 target-version = "py310"
 extend-exclude = [
-    "QuickOSM/test/mocked_web_server.py",
     "x_test*.py",
 ]
 
@@ -63,5 +70,5 @@ select = [
 ban-relative-imports = "all"
 
 [tool.ruff.lint.isort]
-known-first-party = ["QuickOSM"]
+known-first-party = ["QuickOSM", "tests"]
 lines-between-types = 1

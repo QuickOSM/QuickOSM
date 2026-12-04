@@ -33,7 +33,7 @@ make tests
 * For tests, they are launched with `pytest`, with the [pytest-qgis](https://github.com/osgeosuomi/pytest-qgis)
   and [pytest-qt](https://pytest-qt.readthedocs.io) plugins (`requirements/test.txt`).
   pytest-qgis sets up the QGIS application and a stubbed `iface`, the QuickOSM Processing provider is registered
-  in `QuickOSM/test/conftest.py`. New tests should be written as pytest functions, using fixtures such as
+  in `tests/conftest.py`. New tests should be written as pytest functions, using fixtures such as
   `qtbot` or `qgis_iface`. Older tests are still `unittest` classes.
   * They are launched on GitHub Actions, you can check the [CI status](https://github.com/QuickOSM/QuickOSM/actions/workflows/ci.yml) on each commits and pull requests.
   * You can launch them locally:
@@ -42,10 +42,12 @@ make tests
         * Or step by step: `make start_tests`, then `make run_tests` as many times as needed, then `make stop_tests`.
         * Extra pytest arguments can be given: `cd .docker && ./exec.sh -k processing`.
         * If you are using docker, do not forget to update your image from time to time `docker pull qgis/qgis:latest`.
-     * With `python3 -m pytest QuickOSM/test`, from a Python environment where `qgis` can be imported,
+     * With `python3 -m pytest`, from a Python environment where `qgis` can be imported,
        after `pip install -r requirements/test.txt`.
 
-  * Some tests are using internet (Nominatim, Overpass), they can fail if these servers are down.
+  * Tests don't need internet: Nominatim responses are saved in `tests/data/nominatim` and Overpass is replaced
+    by a local server. A few tests checking the real servers are marked with `internet` and are not launched by
+    default, use `-m internet` to launch them, e.g. `cd .docker && ./exec.sh -m internet`.
 
 ## Documentation
 

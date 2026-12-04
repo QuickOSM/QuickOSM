@@ -6,7 +6,7 @@ from qgis.core import QgsApplication, QgsVectorLayer
 from qgis.testing import unittest
 
 from QuickOSM.quick_osm_processing.provider import Provider
-from QuickOSM.test.definitions import TOWN_COORDS, TOWN_NAME
+from tests.definitions import TOWN_COORDS, TOWN_NAME
 
 
 class TestProcessing(unittest.TestCase):

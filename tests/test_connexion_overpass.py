@@ -1,5 +1,7 @@
 """Tests for Overpass API requests."""
 
+import pytest
+
 from qgis.PyQt.QtCore import QUrl, QUrlQuery
 from qgis.testing import unittest
 
@@ -11,20 +13,19 @@ from QuickOSM.core.exceptions import (
     OverpassTimeoutException,
 )
 from QuickOSM.definitions.overpass import OVERPASS_SERVERS
-from QuickOSM.tools.resources import plugin_test_data_path
+from tests.definitions import data_path
 
 
 class TestOverpass(unittest.TestCase):
     """Tests for Overpass API requests."""
 
-    # TODO Enable again when overpass-api.de is reachable, it was down in November 2026
-    @unittest.skip('Temporarily disabled, this test is using internet')
+    @pytest.mark.internet
     def test_real_wrong_request(self):
         """Test wrong request.
 
         This test is using internet.
         """
-        url = QUrl(OVERPASS_SERVERS[0])
+        url = QUrl(OVERPASS_SERVERS[0] + 'interpreter')
         query_string = QUrlQuery()
         query_string.addQueryItem('data', 'fake_query')
         url.setQuery(query_string)
@@ -60,19 +61,19 @@ class TestOverpass(unittest.TestCase):
 
     def test_read_xml_encoding(self):
         """Test #240 related to encoding."""
-        encoding_file = plugin_test_data_path('overpass', 'error_decode_utf8.xml')
+        encoding_file = data_path('overpass', 'error_decode_utf8.xml')
         ConnexionOAPI.check_file(encoding_file)
 
     def test_xml_error(self):
         """Test we can parse Overpass error within a file."""
 
-        timeout_file = plugin_test_data_path('overpass', 'query_timed_out.xml')
+        timeout_file = data_path('overpass', 'query_timed_out.xml')
         with self.assertRaises(OverpassTimeoutException) as error:
             ConnexionOAPI.check_file(timeout_file)
 
         self.assertEqual(str(error.exception), 'OverpassAPI timeout, try again later or a smaller query.')
 
-        run_out_memory = plugin_test_data_path('overpass', 'run_out_memory.xml')
+        run_out_memory = data_path('overpass', 'run_out_memory.xml')
         with self.assertRaises(OverpassMemoryException) as error:
             ConnexionOAPI.check_file(run_out_memory)
 
@@ -82,13 +83,13 @@ class TestOverpass(unittest.TestCase):
             " 'The server would need more or less 513 MB of RAM.')",
         )
 
-        generic_error = plugin_test_data_path('overpass', 'generic_error.xml')
+        generic_error = data_path('overpass', 'generic_error.xml')
         with self.assertRaises(OverpassRuntimeError) as error:
             ConnexionOAPI.check_file(generic_error)
 
         self.assertEqual(str(error.exception), 'Overpass error: FAKE error that I do not know')
 
-        bad_query = plugin_test_data_path('overpass', 'bad_query.xml')
+        bad_query = data_path('overpass', 'bad_query.xml')
         with self.assertRaises(OverpassBadRequestException) as error:
             ConnexionOAPI.check_file(bad_query)
 

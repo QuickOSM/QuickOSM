@@ -1,7 +1,6 @@
 """Manage downloader."""
 
 import logging
-import os
 
 from typing import Optional
 
@@ -45,18 +44,11 @@ class Downloader:
     def download(self, get=False):
         """Download the data"""
         self.errors = []
-        if os.getenv('CI', False) or get:
-            # On CI for testing,
-            # With the mocked web server, the switch to POST doesn't work well for now...
-            # I'm not sure why, as tests are checking that requests in QuickOSM are sent,
-            # it doesn't matter to use GET
-            # To be fixed later
-            # https://github.com/QuickOSM/QuickOSM/pull/446
+        if get:
             # Use GET for Nominatim
             # https://github.com/QuickOSM/QuickOSM/issues/472
             downloader = QgsFileDownloader(self._url, self.result_path, delayStart=True)
         else:
-            # On production
             # https://github.com/QuickOSM/QuickOSM/issues/344
             # We use POST instead of GET for Overpass only
             # We move the "data" GET parameter into the POST request

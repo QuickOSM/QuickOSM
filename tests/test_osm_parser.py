@@ -5,7 +5,7 @@ import unittest
 from qgis.core import Qgis
 
 from QuickOSM.core.parser.osm_parser import OsmParser
-from QuickOSM.tools.resources import plugin_test_data_path
+from tests.definitions import data_path
 
 
 class TestOsmParser(unittest.TestCase):
@@ -14,7 +14,7 @@ class TestOsmParser(unittest.TestCase):
     def setUp(self):
         self.maxDiff = None
 
-        self.file = plugin_test_data_path('osm_parser', 'map.osm')
+        self.file = data_path('osm_parser', 'map.osm')
 
     def test_parser(self):
         """Test if the osm parser output is as expected."""
