@@ -13,7 +13,8 @@ from unittest import mock
 import pytest
 import qgis.utils
 
-from qgis.core import QgsApplication
+from qgis.core import QgsApplication, QgsSettings
+from qgis.PyQt.QtCore import QLocale
 
 from QuickOSM.core.api.nominatim import Nominatim
 from QuickOSM.core.exceptions import NominatimBadRequest
@@ -27,6 +28,10 @@ NOMINATIM_RESPONSES = {
     'La Souterraine': 'souterraine.json',
     'CosWos': 'coswos.json',
 }
+
+# Tests are written in English, whatever the language of the computer.
+QLocale.setDefault(QLocale('en_US'))
+QgsSettings().setValue('locale/userLocale', 'en_US')
 
 # QuickOSM checks that the Processing plugin is enabled.
 qgis.utils.plugins.setdefault('processing', mock.MagicMock())
