@@ -8,8 +8,7 @@
 # IDE
 .idea
 
-# Docker tests
-debug-docker/
+# pytest-qgis
 .qgis-settings/
 
 # Data

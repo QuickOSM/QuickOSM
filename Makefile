@@ -1,26 +1,13 @@
-# QGIS version used for tests, e.g. make tests QGIS_VERSION=4.2
-QGIS_VERSION ?= 3.44
-export QGIS_VERSION
+# Tests in Docker, with a QGIS version and extra pytest arguments if needed:
+# make tests QGIS_VERSION=4.4 ARGS="-k processing"
+tests:
+	@.docker/tests.sh $(ARGS)
 
-start_tests:
-	@echo "Start docker compose with QGIS $(QGIS_VERSION)"
-	@cd .docker && ./start.sh
-
-run_tests:
-	@echo 'Running tests, containers must be running'
-	@cd .docker && ./exec.sh
-
-stop_tests:
-	@echo 'Stopping/killing containers'
-	@cd .docker && ./stop.sh
-
-tests: start_tests run_tests stop_tests
-
+# Processing documentation in docs/processing, with QGIS 4.4
 processing-doc:
-	cd .docker && ./processing_doc.sh
-
-code-doc:
-	cd .docker && ./code_doc.sh
+	@.docker/processing_doc.sh
 
 lint:
 	pre-commit run --all-files
+
+.PHONY: tests processing-doc lint

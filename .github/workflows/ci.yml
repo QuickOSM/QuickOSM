@@ -85,16 +85,11 @@ jobs:
         qgis-version: ['3.44', '4.4']
     env:
       QGIS_VERSION: ${{ matrix.qgis-version }}
-    defaults:
-      run:
-        working-directory: .docker
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
-      - name: Launching docker compose
-        run: ./start.sh
       - name: Running tests
-        run: ./exec.sh
+        run: .docker/tests.sh
 
   pyqt6-check:
     name: PyQt6

@@ -38,16 +38,15 @@ make tests
   * They are launched on GitHub Actions, you can check the [CI status](https://github.com/QuickOSM/QuickOSM/actions/workflows/ci.yml) on each commits and pull requests.
   * You can launch them locally:
      * `make tests` using Docker, with QGIS 3.44 by default.
-        * Another QGIS version can be used, with any `qgis/qgis` tag available on [Docker Hub](https://hub.docker.com/r/qgis/qgis/tags): `make tests QGIS_VERSION=4.2`.
-        * Or step by step: `make start_tests`, then `make run_tests` as many times as needed, then `make stop_tests`.
-        * Extra pytest arguments can be given: `cd .docker && ./exec.sh -k processing`.
-        * If you are using docker, do not forget to update your image from time to time `docker pull qgis/qgis:latest`.
+        * Another QGIS version can be used, with any `qgis/qgis` tag available on [Docker Hub](https://hub.docker.com/r/qgis/qgis/tags): `make tests QGIS_VERSION=4.4`.
+        * Extra pytest arguments can be given: `make tests ARGS="-k processing"`.
+        * Do not forget to update your Docker image from time to time, e.g. `docker pull qgis/qgis:3.44`.
      * With `python3 -m pytest`, from a Python environment where `qgis` can be imported,
        after `pip install -r requirements/test.txt`.
 
   * Tests don't need internet: Nominatim responses are saved in `tests/data/nominatim` and Overpass is replaced
     by a local server. A few tests checking the real servers are marked with `internet` and are not launched by
-    default, use `-m internet` to launch them, e.g. `cd .docker && ./exec.sh -m internet`.
+    default, use `-m internet` to launch them, e.g. `make tests ARGS="-m internet"`.
 
 ## Documentation
 

@@ -1,7 +1,6 @@
 """Generate the Processing documentation, docs/processing/README.md, and the screenshots.
 
-It's launched by processing_doc.sh, in the qgis/qgis Docker image.
-QGIS 4.2 minimum.
+It is launched by processing_doc.sh, in the qgis/qgis Docker image.
 """
 
 import sys
@@ -208,9 +207,6 @@ def generate_processing_doc(provider, output_dir: Path):
 
 def main():
     """Set up QGIS, Processing and the QuickOSM provider, then generate the doc."""
-    if Qgis.QGIS_VERSION_INT < 40200:
-        sys.exit(f'QGIS 4.2 minimum is required, found {Qgis.QGIS_VERSION}')
-
     app = start_app()  # NOQA F841
     qgis.utils.iface = FakeIface()
 

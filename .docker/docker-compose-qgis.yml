@@ -1,16 +1,14 @@
+# Used by tests.sh and processing_doc.sh, with `docker compose run --rm`.
 services:
   qgis:
     image: qgis/qgis:${QGIS_VERSION:-3.44}
-    container_name: qgis
-    # The default command is bash, it exits without a TTY
-    tty: true
+    # Run as the current user, so files written in the repository are not owned by root.
+    user: ${USER_ID:?}:${GROUP_ID:?}
+    working_dir: /plugin
     volumes:
-      # - /tmp/.X11-unix:/tmp/.X11-unix
-      - ../${PLUGIN_NAME}:/tests_directory/${PLUGIN_NAME}
-      - ../tests:/tests_directory/tests
-      - ../pyproject.toml:/tests_directory/pyproject.toml
-      - ../requirements:/tests_directory/requirements
-      - ../debug-docker:/tmp
+      - ..:/plugin
     environment:
-      # - DISPLAY=unix$DISPLAY
-      - DISPLAY=:99
+      HOME: /tmp
+      QT_QPA_PLATFORM: offscreen
+      # The container is removed after each run, no need of a pip cache
+      PIP_NO_CACHE_DIR: 1
