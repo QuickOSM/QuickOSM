@@ -30,8 +30,11 @@ make tests
 ```
 
 * For panels, you can find a quick diagram in the `doc` folder.
-* For tests, they are written with `unittest` and launched with `pytest`.
-  The QGIS application, a fake `iface` and the Processing provider are set up in `QuickOSM/test/conftest.py`.
+* For tests, they are launched with `pytest`, with the [pytest-qgis](https://github.com/osgeosuomi/pytest-qgis)
+  and [pytest-qt](https://pytest-qt.readthedocs.io) plugins (`requirements/test.txt`).
+  pytest-qgis sets up the QGIS application and a stubbed `iface`, the QuickOSM Processing provider is registered
+  in `QuickOSM/test/conftest.py`. New tests should be written as pytest functions, using fixtures such as
+  `qtbot` or `qgis_iface`. Older tests are still `unittest` classes.
   * They are launched on GitHub Actions, you can check the [CI status](https://github.com/QuickOSM/QuickOSM/actions/workflows/ci.yml) on each commits and pull requests.
   * You can launch them locally:
      * `make tests` using Docker, with QGIS 3.44 by default.
@@ -39,14 +42,8 @@ make tests
         * Or step by step: `make start_tests`, then `make run_tests` as many times as needed, then `make stop_tests`.
         * Extra pytest arguments can be given: `cd .docker && ./exec.sh -k processing`.
         * If you are using docker, do not forget to update your image from time to time `docker pull qgis/qgis:latest`.
-     * With `python3 -m pytest QuickOSM/test`, from a Python environment where `qgis` and `processing` can be imported.
-     * From QGIS Desktop, in the Python console, if `pytest` is installed in the QGIS Python environment:
-
-```python
-from qgis.utils import plugins
-
-plugins['QuickOSM'].run_tests()  # or run_tests('-k', 'processing')
-```
+     * With `python3 -m pytest QuickOSM/test`, from a Python environment where `qgis` can be imported,
+       after `pip install -r requirements/test.txt`.
 
   * Some tests are using internet (Nominatim, Overpass), they can fail if these servers are down.
 
