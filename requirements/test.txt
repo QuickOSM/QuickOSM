@@ -1,3 +1,4 @@
 pytest
 pytest-qgis
 pytest-qt
+pytest-httpserver

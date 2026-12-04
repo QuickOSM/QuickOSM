@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 export $(grep -v '^#' .env | xargs)
 
-PACKAGES="pytest pytest-qgis pytest-qt"
-docker exec -t qgis sh -c "pip3 install --break-system-packages ${PACKAGES} || pip3 install ${PACKAGES}"
+REQUIREMENTS="/tests_directory/requirements/test.txt"
+docker exec -t qgis sh -c "pip3 install --break-system-packages -r ${REQUIREMENTS} || pip3 install -r ${REQUIREMENTS}"
 
 docker exec -t -e QT_QPA_PLATFORM=offscreen qgis sh \
-  -c "cd /tests_directory && python3 -m pytest ${PLUGIN_NAME}/test -v $*"
+  -c "cd /tests_directory && python3 -m pytest tests -v $*"

@@ -7,6 +7,9 @@ services:
     volumes:
       # - /tmp/.X11-unix:/tmp/.X11-unix
       - ../${PLUGIN_NAME}:/tests_directory/${PLUGIN_NAME}
+      - ../tests:/tests_directory/tests
+      - ../pyproject.toml:/tests_directory/pyproject.toml
+      - ../requirements:/tests_directory/requirements
       - ../debug-docker:/tmp
     environment:
       # - DISPLAY=unix$DISPLAY

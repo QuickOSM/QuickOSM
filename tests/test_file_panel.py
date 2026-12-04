@@ -5,16 +5,16 @@ import unittest
 from qgis.core import QgsProject
 
 from QuickOSM.definitions.osm import MultiType
-from QuickOSM.tools.resources import plugin_test_data_path
 from QuickOSM.ui.dialog import Dialog
 from QuickOSM.ui.osm_file_panel import OsmFilePanel
+from tests.definitions import data_path
 
 
 class TestFileLoader(unittest.TestCase):
     """Test the osm file loader panel."""
 
     def setUp(self):
-        self.file = plugin_test_data_path('osm_parser', 'map.osm')
+        self.file = data_path('osm_parser', 'map.osm')
 
     def test_generate_filter(self):
         """Test if we can obtain a valid filter expression"""

@@ -1,0 +1,23 @@
+[
+    {
+        "place_id": 85181165,
+        "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 3087754661,
+        "lat": "43.6083429",
+        "lon": "3.8777134",
+        "class": "amenity",
+        "type": "coworking_space",
+        "place_rank": 30,
+        "importance": 7.41214618142522e-05,
+        "addresstype": "amenity",
+        "name": "Coswos",
+        "display_name": "Coswos, Rue de la Charrue, Comédie, Centre, Montpellier, Hérault, Occitanie, France métropolitaine, 34062, France",
+        "boundingbox": [
+            "43.6082929",
+            "43.6083929",
+            "3.8776634",
+            "3.8777634"
+        ]
+    }
+]

@@ -1,5 +1,7 @@
 """Tests for Nominatim API requests."""
 
+import pytest
+
 from qgis.testing import unittest
 
 from QuickOSM.core.api.nominatim import Nominatim
@@ -17,7 +19,7 @@ class TestNominatim(unittest.TestCase):
     def test_wrong_request(self):
         """Test wrong request.
 
-        This test is using internet.
+        The Nominatim request is mocked.
         """
         nominatim = Nominatim(NOMINATIM_SERVERS[0])
 
@@ -43,7 +45,7 @@ class TestNominatim(unittest.TestCase):
     def test_wrong_request_area(self):
         """Test wrong osm_id request.
 
-        This test is using internet.
+        The Nominatim request is mocked.
         """
         nominatim = Nominatim(NOMINATIM_SERVERS[0])
 
@@ -60,18 +62,18 @@ class TestNominatim(unittest.TestCase):
     def test_request_area(self):
         """Test valid osm_id request.
 
-        This test is using internet.
+        The Nominatim request is mocked.
         """
         nominatim = Nominatim(NOMINATIM_SERVERS[0])
 
-        osm_id = nominatim.get_first_polygon_from_query('Montpellier', True)
+        osm_id = nominatim.get_first_polygon_from_query('Montpellier')
 
         self.assertEqual(osm_id, 28722)
 
     def test_wrong_request_coord(self):
         """Test wrong coordinate request.
 
-        This test is using internet.
+        The Nominatim request is mocked.
         """
         nominatim = Nominatim(NOMINATIM_SERVERS[0])
 
@@ -83,13 +85,20 @@ class TestNominatim(unittest.TestCase):
     def test_request_coord(self):
         """Test valid coordinate request.
 
-        This test is using internet.
+        The Nominatim request is mocked.
         """
         nominatim = Nominatim(NOMINATIM_SERVERS[0])
 
-        coord = nominatim.get_first_point_from_query('Montpellier', True)
+        coord = nominatim.get_first_point_from_query('Montpellier')
 
         self.assertTupleEqual(coord, ('3.8767337', '43.6112422'))
+
+
+@pytest.mark.internet
+def test_real_request_area():
+    """Test a simple request on the real Nominatim server, to check its API."""
+    nominatim = Nominatim(NOMINATIM_SERVERS[0])
+    assert nominatim.get_first_polygon_from_query('Montpellier') == 28722
 
 
 if __name__ == '__main__':
