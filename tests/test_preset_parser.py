@@ -4,7 +4,10 @@ import collections as col
 import unittest
 import xml.dom.minidom as xml
 
+from unittest import mock
+
 from QuickOSM.core.parser.preset_parser import PresetsParser
+from tests.definitions import data_path
 
 
 class TestPresetParser(unittest.TestCase):
@@ -162,6 +165,10 @@ class TestPresetParser(unittest.TestCase):
         self.assertEqual(expected_dict_item, result.items)
         self.assertEqual(expected_dict_element, result.elements)
 
+    @mock.patch(
+        'QuickOSM.core.parser.preset_parser.resources_path',
+        lambda *args: data_path('preset', 'map_features_empty.json'),
+    )
     def test_retrieval_couples(self):
         """Test if we can retrieve the key/value couples"""
 

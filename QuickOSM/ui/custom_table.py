@@ -68,7 +68,7 @@ class TableKeyValue:
         completer_model.setStringList(keys_preset)
         self.preset.addItems(keys_preset)
         self.preset.addItem(keys_preset.pop(0))
-        if not os.getenv('CI') and self.panel and self.panel == Panels.QuickQuery:
+        if self.panel and self.panel == Panels.QuickQuery:
             for k, key in enumerate(keys_preset):
                 icon_path = self.preset_data.elements[key].icon
                 widget_item = QListWidgetItem(key)
