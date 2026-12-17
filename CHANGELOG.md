@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2.6.1 - 2026-12-17
+
 * Fix a crash of QGIS during the Nominatim lookup of the "In" and "Around" queries, #573
 * Fix some Qt6 API in Actions
 * Add again Processing algorithm documentation

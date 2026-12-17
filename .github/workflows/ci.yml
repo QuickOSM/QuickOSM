@@ -98,6 +98,7 @@ jobs:
       plugin_path: QuickOSM
 
   package-commit:
+    if: github.repository == 'QuickOSM/QuickOSM' && !startsWith(github.ref, 'refs/tags/')
     needs: [test-qgis, pre-commit, pyqt6-check]
 
     name: Package commit
@@ -142,11 +143,13 @@ jobs:
           path: tmp
 
   release:
-    needs: [test-qgis, pre-commit, translations, pyqt6-check]
+    needs: [test-qgis, pre-commit, pyqt6-check]
 
     name: Package release
     runs-on: ubuntu-latest
-    if: github.repository == 'QuickOSM/QuickOSM' && contains(github.ref, 'refs/tags/')
+    if: github.repository == 'QuickOSM/QuickOSM' && startsWith(github.ref, 'refs/tags/')
+    permissions:
+      contents: write
 
     steps:
       - name: Set env
@@ -174,7 +177,7 @@ jobs:
         uses: ncipollo/release-action@v1.21.0
         with:
           bodyFile: release.md
-          token: ${{ secrets.QGIS_PLUGIN_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Package and deploy the zip
         run: >-
@@ -182,6 +185,6 @@ jobs:
           -vv
           release ${{ env.RELEASE_VERSION }}
           --compile-all-ts
-          --github-token ${{ secrets.QGIS_PLUGIN_TOKEN }}
+          --github-token ${{ secrets.GITHUB_TOKEN }}
           --qgis-token ${{ secrets.QGIS_TOKEN }}
           --create-plugin-repo
