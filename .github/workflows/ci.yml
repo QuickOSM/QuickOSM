@@ -181,7 +181,7 @@ jobs:
           qgis-plugin-ci
           -vv
           release ${{ env.RELEASE_VERSION }}
-          --weblate-token ${{ secrets.WEBLATE_TOKEN }}
+          --compile-all-ts
           --github-token ${{ secrets.QGIS_PLUGIN_TOKEN }}
           --qgis-token ${{ secrets.QGIS_TOKEN }}
           --create-plugin-repo
