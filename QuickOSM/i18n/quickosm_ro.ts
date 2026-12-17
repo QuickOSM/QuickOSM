@@ -1591,8 +1591,8 @@
     </message>
     <message>
         <location filename="../resources/ui/main_window.ui" line="0" />
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The web-based translating platform &lt;a href="https://www.transifex.com/projects/p/gui/"&gt;&lt;span style=" text-decoration: underline; color:#0057ae;"&gt;Transifex&lt;/span&gt;&lt;/a&gt; is used. It's easier for translators. Join us !&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Platforma web de traducere &lt;a href="https://www.transifex.com/projects/p/gui/"&gt;&lt;span style=" text-decoration: underline; color:#0057ae;"&gt;Transifex&lt;/span&gt;&lt;/a&gt; este folosita. E mai usor pentru traducatori. Alatura-ni-te!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The web-based translating platform &lt;a href="https://hosted.weblate.org/projects/quickosm/quickosm/"&gt;&lt;span style=" text-decoration: underline; color:#0057ae;"&gt;Weblate&lt;/span&gt;&lt;/a&gt; is used. It's easier for translators. Join us !&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished" />
     </message>
     <message>
         <location filename="../resources/ui/main_window.ui" line="0" />
