@@ -13,8 +13,8 @@ We provide a Makefile which helps the developers to:
 
 ## Translation
 
-The UI is available on [Transifex](https://www.transifex.com/quickosm/gui/), no development
-knowledge is required. [![Transifex 🗺](https://github.com/QuickOSM/QuickOSM/actions/workflows/transifex.yml/badge.svg)](https://github.com/QuickOSM/QuickOSM/actions/workflows/transifex.yml)
+The UI is available on [Weblate](https://hosted.weblate.org/projects/quickosm/quickosm/), no development
+knowledge is required.
 
 ## Code
 

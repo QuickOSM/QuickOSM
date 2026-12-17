@@ -5,7 +5,8 @@
 [![QGIS.org](https://img.shields.io/badge/QGIS.org-published-green)](https://plugins.qgis.org/plugins/QuickOSM/)
 [![Documentation 📚](https://github.com/QuickOSM/QuickOSM/actions/workflows/publish-doc.yml/badge.svg)](https://github.com/QuickOSM/QuickOSM/actions/workflows/publish-doc.yml)
 [![Tests 🎳](https://github.com/QuickOSM/QuickOSM/actions/workflows/ci.yml/badge.svg)](https://github.com/QuickOSM/QuickOSM/actions/workflows/ci.yml)
-[![Transifex 🗺](https://github.com/QuickOSM/QuickOSM/actions/workflows/transifex.yml/badge.svg)](https://github.com/QuickOSM/QuickOSM/actions/workflows/transifex.yml)
+
+[//]: # ([![Transifex 🗺]&#40;https://github.com/QuickOSM/QuickOSM/actions/workflows/transifex.yml/badge.svg&#41;]&#40;https://github.com/QuickOSM/QuickOSM/actions/workflows/transifex.yml&#41;)
 
 ## Versions
 
@@ -41,7 +42,7 @@ or some actions (right-click in the attribute table) for each entity (edit in JO
 
 ## Translation
 
-* The web-based translating platform [Transifex](https://www.transifex.com/quickosm/gui/dashboard/) is used.
+* The web-based translating platform [Weblate](https://hosted.weblate.org/projects/quickosm/quickosm/) is used.
 
 ## Credits
 
