@@ -45,11 +45,6 @@
         <translation>Chci si přečíst autorská práva</translation>
     </message>
     <message>
-        <location filename="../tools/custom_logging.py" line="57" />
-        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <location filename="../definitions/osm.py" line="88" />
         <source>And</source>
         <translation>A</translation>
@@ -60,331 +55,9 @@
         <translation>Nebo</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="58" />
-        <location filename="../ui/quick_query_panel.py" line="79" />
-        <source>In</source>
-        <translation>V</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="59" />
-        <location filename="../ui/quick_query_panel.py" line="80" />
-        <source>Around</source>
-        <translation>V okolí</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="49" />
-        <location filename="../ui/map_preset_panel.py" line="60" />
-        <location filename="../ui/quick_query_panel.py" line="81" />
-        <source>Canvas Extent</source>
-        <translation>Rozsah plátna</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="50" />
-        <location filename="../ui/map_preset_panel.py" line="61" />
-        <location filename="../ui/quick_query_panel.py" line="82" />
-        <source>Layer Extent</source>
-        <translation>Rozsah vrstvy</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="62" />
-        <location filename="../ui/quick_query_panel.py" line="83" />
-        <source>Not Spatial</source>
-        <translation>Není prostorové</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="146" />
-        <source>Save query in a new preset</source>
-        <translation>Uložit dotaz do nové předvolby</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="151" />
-        <source>Save and add query to an existing preset</source>
-        <translation>Uložit a přidat dotaz k existujícímu přednastavení</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="202" />
-        <source>allKeys</source>
-        <translation>allKeys</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="255" />
-        <source>Add in an existing preset</source>
-        <translation>Přidat do existujícího přednastavení</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="256" />
-        <source>Please select the preset in which the query will be added:</source>
-        <translation>Vyberte prosím přednastavení, do kterého bude dotaz přidán.</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="192" />
-        <location filename="../ui/map_preset_panel.py" line="115" />
-        <location filename="../ui/quick_query_panel.py" line="328" />
-        <source>No description</source>
-        <translation>Bez popisu</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="339" />
-        <source>Run the query</source>
-        <translation>Spusťte dotaz</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="340" />
-        <source>Save this query in a new preset</source>
-        <translation>Uložit tento dotaz do nové předvolby</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="172" />
-        <source>Successful query, {} layer(s) has been loaded.</source>
-        <translation>Dotaz byl úspěšný, {} vrstva(y) byla načtena.</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="176" />
-        <source>No result</source>
-        <translation>Žádný výsledek</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="178" />
-        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
+        <location filename="../tools/custom_logging.py" line="57" />
+        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="51" />
-        <source>Select an OSM/PBF file</source>
-        <translation>Vyberte soubor OSM/PBF</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="57" />
-        <source>Select OSM conf file</source>
-        <translation>Vyberte soubor OSM conf</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="222" />
-        <location filename="../ui/osm_file_panel.py" line="210" />
-        <source>Successful query</source>
-        <translation>Úspěšný dotaz</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="203" />
-        <source>Edit the preset</source>
-        <translation>Upravit přednastavení</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="204" />
-        <source>Delete the preset</source>
-        <translation>Smazat přednastavení</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="247" />
-        <source>Confirm preset deletion</source>
-        <translation>Potvrdit smazání přednastavení</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="248" />
-        <source>Are you sure you want to delete the preset '{name}'?</source>
-        <translation>Opravdu chcete odstranit předvolbu '{name}'?</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="52" />
-        <source>Add a new server in the list</source>
-        <translation>Přidat nový server do seznamu</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="53" />
-        <source>Remove the selected server from the list</source>
-        <translation>Odebrat vybraný server ze seznamu</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="140" />
-        <source>Please enter a URL.</source>
-        <translation>Zadejte URL</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="144" />
-        <source>The URL must begin with “http”.</source>
-        <translation>URL musí začínat s “http”.</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="149" />
-        <source>This server is already in the list.</source>
-        <translation>Tento server už je v seznamu.</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="182" />
-        <source>Please select a server from the list.</source>
-        <translation>Vyberte server ze seznamu.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="45" />
-        <source>Query on all keys</source>
-        <translation>Dotaz na všechny klíče</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="46" />
-        <source>Query on all values</source>
-        <translation>Dotaz na všechny hodnoty</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="94" />
-        <source>Not mandatory. Ex: bakery</source>
-        <translation>Není povinné. Například pekárna.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="128" />
-        <source>Add a line below.</source>
-        <translation>Přidat řádek dolů.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="132" />
-        <source>Remove the line.</source>
-        <translation>Odstranit řádek.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="143" />
-        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="160" />
-        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
-        <translation>Klíč OSM k načtení. Pokud je prázdný, budou načteny všechny klíče.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="181" />
-        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
-        <translation>Hodnota OSM k získání. Pokud je prázdná, budou získány všechny hodnoty.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="119" />
-        <location filename="../ui/dialog.py" line="167" />
-        <source>Reload the query in a new file</source>
-        <translation>Obnovte dotaz v novém souboru</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="244" />
-        <source>A critical error occurred, this is the traceback:</source>
-        <translation>Došlo ke kritické chybě, toto je zpětná stopa:</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="251" />
-        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="298" />
-        <source>Open log panel</source>
-        <translation>Otevřít panel s protokolem</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="302" />
-        <source>More details</source>
-        <translation>Další detaily</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="55" />
-        <source>Add a new query to the map preset</source>
-        <translation>Přidat nový dotaz do předvolby mapy</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="60" />
-        <source>Remove the selected query from the map preset</source>
-        <translation>Odstraňte vybraný dotaz z přednastavení mapy.</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="73" />
-        <location filename="../ui/edit_preset.py" line="79" />
-        <source>Save to temporary file</source>
-        <translation>Uložit do dočasného souboru</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="115" />
-        <source>Rename</source>
-        <translation>Přejmenovat</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="116" />
-        <source>Delete</source>
-        <translation>Smazat</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="137" />
-        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="144" />
-        <source>The name of QML files must follow this convention</source>
-        <translation>Názvy souborů QML se musí řídit touto konvencí</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="147" />
-        <source>name of the preset</source>
-        <translation>název předvolby</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="149" />
-        <source>name of the query</source>
-        <translation>název dotazu</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="151" />
-        <source>geometry</source>
-        <translation>geometrie</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="154" />
-        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
-        <translation>Tyto parametry jsou odděleny znakem "_" a geometrie musí mít jednu z těchto hodnot:</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="161" />
-        <source>For the current preset "{file_name}"</source>
-        <translation>Pro aktuální přednastavení "{file_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="163" />
-        <source>and the current query "{query_name}"</source>
-        <translation>a aktuální dotaz "{query_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="165" />
-        <source>this is the list of filenames you can use</source>
-        <translation>toto je seznam názvů souborů, které můžete použít</translation>
-    </message>
-    <message>
-        <location filename="../core/utilities/query_saved.py" line="251" />
-        <location filename="../core/utilities/query_saved.py" line="229" />
-        <location filename="../core/utilities/query_saved.py" line="179" />
-        <location filename="../quick_osm_processing/build_input.py" line="100" />
-        <location filename="../ui/edit_preset.py" line="303" />
-        <location filename="../ui/edit_preset.py" line="258" />
-        <source>Query</source>
-        <translation>Dotaz</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="283" />
-        <source>Confirm query deletion</source>
-        <translation>Potvrďte smazání dotazu</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="284" />
-        <source>Are you sure you want to delete the query '{name}'?</source>
-        <translation>Opravdu chcete smazat dotaz '{name}'?</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>Rename the query</source>
-        <translation>Přejmenovat dotaz</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>New name:</source>
-        <translation>Nový název:</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="76" />
-        <source>Select a directory</source>
-        <translation>Vyberte adresář</translation>
     </message>
     <message>
         <location filename="../quick_osm_processing/build_input.py" line="51" />
@@ -405,6 +78,16 @@
         <location filename="../quick_osm_processing/build_input.py" line="63" />
         <source>The Overpass API server to use to build the encoded URL.</source>
         <translation>Server rozhraní Overpass API, který se použije k vytvoření kódované adresy URL.</translation>
+    </message>
+    <message>
+        <location filename="../core/utilities/query_saved.py" line="251" />
+        <location filename="../core/utilities/query_saved.py" line="229" />
+        <location filename="../core/utilities/query_saved.py" line="179" />
+        <location filename="../ui/edit_preset.py" line="303" />
+        <location filename="../ui/edit_preset.py" line="258" />
+        <location filename="../quick_osm_processing/build_input.py" line="100" />
+        <source>Query</source>
+        <translation>Dotaz</translation>
     </message>
     <message>
         <location filename="../quick_osm_processing/build_input.py" line="102" />
@@ -557,12 +240,38 @@
         <translation>Stáhněte OSM data z dotazu v rozsahu</translation>
     </message>
     <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
+        <source>Decorate a layer from OSM</source>
+        <translation>Ozdobit vrstvu z OSM</translation>
+    </message>
+    <message>
         <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
         <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
         <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
         <source>Advanced</source>
         <translation>Pokročilý</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
+        <source>Decorate the layer as an QuickOSM output.</source>
+        <translation>Ozdobit vrstvu jako výstup QuickOSM.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
+        <source>Layer</source>
+        <translation>Vrstva</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
+        <source>Output layer</source>
+        <translation>Výstupní vrstva</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="165" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
+        <source>© OpenStreetMap contributors</source>
+        <translation>© Přispěvatelé OpenStreetMap</translation>
     </message>
     <message>
         <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
@@ -617,51 +326,466 @@
         <translation>Výstup ostatních relací</translation>
     </message>
     <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
-        <source>Decorate a layer from OSM</source>
-        <translation>Ozdobit vrstvu z OSM</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
-        <source>Decorate the layer as an QuickOSM output.</source>
-        <translation>Ozdobit vrstvu jako výstup QuickOSM.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
-        <source>Layer</source>
-        <translation>Vrstva</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
-        <source>Output layer</source>
-        <translation>Výstupní vrstva</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="165" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
-        <source>© OpenStreetMap contributors</source>
-        <translation>© Přispěvatelé OpenStreetMap</translation>
-    </message>
-    <message>
         <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
         <source>Build raw query</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../core/query_preparation.py" line="142" />
-        <location filename="../core/query_preparation.py" line="121" />
-        <source>Missing extent parameter.</source>
-        <translation>Chybějící parametr rozsahu.</translation>
+        <location filename="../ui/osm_file_panel.py" line="51" />
+        <source>Select an OSM/PBF file</source>
+        <translation>Vyberte soubor OSM/PBF</translation>
     </message>
     <message>
-        <location filename="../core/query_preparation.py" line="168" />
-        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
+        <location filename="../ui/osm_file_panel.py" line="57" />
+        <source>Select OSM conf file</source>
+        <translation>Vyberte soubor OSM conf</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="222" />
+        <location filename="../ui/osm_file_panel.py" line="210" />
+        <source>Successful query</source>
+        <translation>Úspěšný dotaz</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="81" />
+        <location filename="../ui/map_preset_panel.py" line="60" />
+        <location filename="../ui/query_panel.py" line="49" />
+        <source>Canvas Extent</source>
+        <translation>Rozsah plátna</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="82" />
+        <location filename="../ui/map_preset_panel.py" line="61" />
+        <location filename="../ui/query_panel.py" line="50" />
+        <source>Layer Extent</source>
+        <translation>Rozsah vrstvy</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="119" />
+        <location filename="../ui/dialog.py" line="167" />
+        <source>Reload the query in a new file</source>
+        <translation>Obnovte dotaz v novém souboru</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="244" />
+        <source>A critical error occurred, this is the traceback:</source>
+        <translation>Došlo ke kritické chybě, toto je zpětná stopa:</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="251" />
+        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../core/query_preparation.py" line="226" />
-        <source>WKT detected for "geocodeCoords".</source>
-        <translation>WKT detekováno pro "geocodeCoords".</translation>
+        <location filename="../ui/dialog.py" line="298" />
+        <source>Open log panel</source>
+        <translation>Otevřít panel s protokolem</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="302" />
+        <source>More details</source>
+        <translation>Další detaily</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="45" />
+        <source>Query on all keys</source>
+        <translation>Dotaz na všechny klíče</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="46" />
+        <source>Query on all values</source>
+        <translation>Dotaz na všechny hodnoty</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="94" />
+        <source>Not mandatory. Ex: bakery</source>
+        <translation>Není povinné. Například pekárna.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="128" />
+        <source>Add a line below.</source>
+        <translation>Přidat řádek dolů.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="132" />
+        <source>Remove the line.</source>
+        <translation>Odstranit řádek.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="143" />
+        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="160" />
+        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
+        <translation>Klíč OSM k načtení. Pokud je prázdný, budou načteny všechny klíče.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="181" />
+        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
+        <translation>Hodnota OSM k získání. Pokud je prázdná, budou získány všechny hodnoty.</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="172" />
+        <source>Successful query, {} layer(s) has been loaded.</source>
+        <translation>Dotaz byl úspěšný, {} vrstva(y) byla načtena.</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="176" />
+        <source>No result</source>
+        <translation>Žádný výsledek</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="178" />
+        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="55" />
+        <source>Add a new query to the map preset</source>
+        <translation>Přidat nový dotaz do předvolby mapy</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="60" />
+        <source>Remove the selected query from the map preset</source>
+        <translation>Odstraňte vybraný dotaz z přednastavení mapy.</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="73" />
+        <location filename="../ui/edit_preset.py" line="79" />
+        <source>Save to temporary file</source>
+        <translation>Uložit do dočasného souboru</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="115" />
+        <source>Rename</source>
+        <translation>Přejmenovat</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="116" />
+        <source>Delete</source>
+        <translation>Smazat</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="137" />
+        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="144" />
+        <source>The name of QML files must follow this convention</source>
+        <translation>Názvy souborů QML se musí řídit touto konvencí</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="147" />
+        <source>name of the preset</source>
+        <translation>název předvolby</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="149" />
+        <source>name of the query</source>
+        <translation>název dotazu</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="151" />
+        <source>geometry</source>
+        <translation>geometrie</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="154" />
+        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
+        <translation>Tyto parametry jsou odděleny znakem "_" a geometrie musí mít jednu z těchto hodnot:</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="161" />
+        <source>For the current preset "{file_name}"</source>
+        <translation>Pro aktuální přednastavení "{file_name}"</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="163" />
+        <source>and the current query "{query_name}"</source>
+        <translation>a aktuální dotaz "{query_name}"</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="165" />
+        <source>this is the list of filenames you can use</source>
+        <translation>toto je seznam názvů souborů, které můžete použít</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="283" />
+        <source>Confirm query deletion</source>
+        <translation>Potvrďte smazání dotazu</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="284" />
+        <source>Are you sure you want to delete the query '{name}'?</source>
+        <translation>Opravdu chcete smazat dotaz '{name}'?</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>Rename the query</source>
+        <translation>Přejmenovat dotaz</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>New name:</source>
+        <translation>Nový název:</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="79" />
+        <location filename="../ui/map_preset_panel.py" line="58" />
+        <source>In</source>
+        <translation>V</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="80" />
+        <location filename="../ui/map_preset_panel.py" line="59" />
+        <source>Around</source>
+        <translation>V okolí</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="83" />
+        <location filename="../ui/map_preset_panel.py" line="62" />
+        <source>Not Spatial</source>
+        <translation>Není prostorové</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="328" />
+        <location filename="../ui/map_preset_panel.py" line="192" />
+        <location filename="../ui/map_preset_panel.py" line="115" />
+        <source>No description</source>
+        <translation>Bez popisu</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="203" />
+        <source>Edit the preset</source>
+        <translation>Upravit přednastavení</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="204" />
+        <source>Delete the preset</source>
+        <translation>Smazat přednastavení</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="247" />
+        <source>Confirm preset deletion</source>
+        <translation>Potvrdit smazání přednastavení</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="248" />
+        <source>Are you sure you want to delete the preset '{name}'?</source>
+        <translation>Opravdu chcete odstranit předvolbu '{name}'?</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="52" />
+        <source>Add a new server in the list</source>
+        <translation>Přidat nový server do seznamu</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="53" />
+        <source>Remove the selected server from the list</source>
+        <translation>Odebrat vybraný server ze seznamu</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="140" />
+        <source>Please enter a URL.</source>
+        <translation>Zadejte URL</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="144" />
+        <source>The URL must begin with “http”.</source>
+        <translation>URL musí začínat s “http”.</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="149" />
+        <source>This server is already in the list.</source>
+        <translation>Tento server už je v seznamu.</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="182" />
+        <source>Please select a server from the list.</source>
+        <translation>Vyberte server ze seznamu.</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="146" />
+        <source>Save query in a new preset</source>
+        <translation>Uložit dotaz do nové předvolby</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="151" />
+        <source>Save and add query to an existing preset</source>
+        <translation>Uložit a přidat dotaz k existujícímu přednastavení</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="202" />
+        <source>allKeys</source>
+        <translation>allKeys</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="255" />
+        <source>Add in an existing preset</source>
+        <translation>Přidat do existujícího přednastavení</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="256" />
+        <source>Please select the preset in which the query will be added:</source>
+        <translation>Vyberte prosím přednastavení, do kterého bude dotaz přidán.</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="339" />
+        <source>Run the query</source>
+        <translation>Spusťte dotaz</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="340" />
+        <source>Save this query in a new preset</source>
+        <translation>Uložit tento dotaz do nové předvolby</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="76" />
+        <source>Select a directory</source>
+        <translation>Vyberte adresář</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="36" />
+        <source>OpenStreetMap Browser</source>
+        <translation>OpenStreetMap Prohlížeč</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="62" />
+        <source>User default editor</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="104" />
+        <source>Sketchline</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="155" />
+        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
+        <translation>Omlouváme se, pole '{fieldname}' je prázdné pro tuto entitu.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="192" />
+        <source>The JOSM remote seems to be disabled.</source>
+        <translation>Vzálené ovládání JOSM se zdá být vypnuté.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="218" />
+        <source>Sorry, this field is empty for this entity.</source>
+        <translation>Omlouváme se, ale toto pole je prázdné pro tuto entitu.</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="233" />
+        <source>Prepare outputs</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/process.py" line="238" />
+        <source>Downloading data from Overpass {server_name}</source>
+        <translation>Stahování dat z Overpass {server_name}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="46" />
+        <source>Bad request OverpassAPI.</source>
+        <translation>Špatný požadavek OverpassAPI.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="58" />
+        <source>OverpassAPI timeout, try again later or a smaller query.</source>
+        <translation>OverpassAPI timeout, zkuste to znovu později nebo s menším dotazem.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="67" />
+        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
+        <translation>OverpassAPI obdržel příliš mnoho požadavků, zkuste to prosím později nebo s menším dotazem.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="77" />
+        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
+        <translation>OverpassAPI má vyčerpánu paměť, zkuste jiný dotaz nebo menší oblast.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="78" />
+        <source>The server would need more or less {number} {unit} of RAM.</source>
+        <translation>Server by potřeboval více nebo méně {number} {unit} RAM.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="88" />
+        <source>Overpass error: {message}</source>
+        <translation>Overpass chyba: {message}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="109" />
+        <source>Error while building the query</source>
+        <translation>Chyba při sestavování dotazu</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="119" />
+        <source>The query is not supported by the plugin because of : {key}</source>
+        <translation>Dotaz není podporován pluginem kvůli: {key}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="137" />
+        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
+        <translation>Nominatim nenašel žádná data pro oblast s názvem "{place_name}".</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="152" />
+        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
+        <translation>Nebylo nalezeno žádné pojmenované území pro OSM {osm_type} s názvem "{place_name}".</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="156" />
+        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="172" />
+        <source>The file does not exist.</source>
+        <translation>Soubor neexistuje.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="183" />
+        <source>The output directory does not exist.</source>
+        <translation>Výstupní složka neexistuje.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="192" />
+        <source>The output file already exist, set a prefix.</source>
+        <translation>Výstupní soubor již existuje, nastavte předponu.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="205" />
+        <source>The layer combobox is empty.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="214" />
+        <source>A parameter is missing :</source>
+        <translation>Chybí parametr :</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="224" />
+        <source>None of the preset is selected. You can't run nothing.</source>
+        <translation>Není vybrána žádná předvolba. Nemůžete nic spustit.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="232" />
+        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="245" />
+        <source>No OSM objects selected. Please select one.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="254" />
+        <source>No outputs selected. Please select one.</source>
+        <translation>Nebyly vybrány žádné výstupy. Prosím vyberte jeden.</translation>
     </message>
     <message>
         <location filename="../core/query_factory.py" line="26" />
@@ -790,144 +914,20 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../core/actions.py" line="36" />
-        <source>OpenStreetMap Browser</source>
-        <translation>OpenStreetMap Prohlížeč</translation>
+        <location filename="../core/query_preparation.py" line="142" />
+        <location filename="../core/query_preparation.py" line="121" />
+        <source>Missing extent parameter.</source>
+        <translation>Chybějící parametr rozsahu.</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="62" />
-        <source>User default editor</source>
+        <location filename="../core/query_preparation.py" line="168" />
+        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../core/actions.py" line="104" />
-        <source>Sketchline</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="155" />
-        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
-        <translation>Omlouváme se, pole '{fieldname}' je prázdné pro tuto entitu.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="192" />
-        <source>The JOSM remote seems to be disabled.</source>
-        <translation>Vzálené ovládání JOSM se zdá být vypnuté.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="218" />
-        <source>Sorry, this field is empty for this entity.</source>
-        <translation>Omlouváme se, ale toto pole je prázdné pro tuto entitu.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="46" />
-        <source>Bad request OverpassAPI.</source>
-        <translation>Špatný požadavek OverpassAPI.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="58" />
-        <source>OverpassAPI timeout, try again later or a smaller query.</source>
-        <translation>OverpassAPI timeout, zkuste to znovu později nebo s menším dotazem.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="67" />
-        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
-        <translation>OverpassAPI obdržel příliš mnoho požadavků, zkuste to prosím později nebo s menším dotazem.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="77" />
-        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
-        <translation>OverpassAPI má vyčerpánu paměť, zkuste jiný dotaz nebo menší oblast.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="78" />
-        <source>The server would need more or less {number} {unit} of RAM.</source>
-        <translation>Server by potřeboval více nebo méně {number} {unit} RAM.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="88" />
-        <source>Overpass error: {message}</source>
-        <translation>Overpass chyba: {message}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="109" />
-        <source>Error while building the query</source>
-        <translation>Chyba při sestavování dotazu</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="119" />
-        <source>The query is not supported by the plugin because of : {key}</source>
-        <translation>Dotaz není podporován pluginem kvůli: {key}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="137" />
-        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
-        <translation>Nominatim nenašel žádná data pro oblast s názvem "{place_name}".</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="152" />
-        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
-        <translation>Nebylo nalezeno žádné pojmenované území pro OSM {osm_type} s názvem "{place_name}".</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="156" />
-        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="172" />
-        <source>The file does not exist.</source>
-        <translation>Soubor neexistuje.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="183" />
-        <source>The output directory does not exist.</source>
-        <translation>Výstupní složka neexistuje.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="192" />
-        <source>The output file already exist, set a prefix.</source>
-        <translation>Výstupní soubor již existuje, nastavte předponu.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="205" />
-        <source>The layer combobox is empty.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="214" />
-        <source>A parameter is missing :</source>
-        <translation>Chybí parametr :</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="224" />
-        <source>None of the preset is selected. You can't run nothing.</source>
-        <translation>Není vybrána žádná předvolba. Nemůžete nic spustit.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="232" />
-        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="245" />
-        <source>No OSM objects selected. Please select one.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="254" />
-        <source>No outputs selected. Please select one.</source>
-        <translation>Nebyly vybrány žádné výstupy. Prosím vyberte jeden.</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="233" />
-        <source>Prepare outputs</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/process.py" line="238" />
-        <source>Downloading data from Overpass {server_name}</source>
-        <translation>Stahování dat z Overpass {server_name}</translation>
+        <location filename="../core/query_preparation.py" line="226" />
+        <source>WKT detected for "geocodeCoords".</source>
+        <translation>WKT detekováno pro "geocodeCoords".</translation>
     </message>
     <message>
         <location filename="../core/utilities/tools.py" line="92" />

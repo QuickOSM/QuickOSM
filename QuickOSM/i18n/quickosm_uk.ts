@@ -45,11 +45,6 @@
         <translation>Ознайомитись із застереженнями щодо авторських прав</translation>
     </message>
     <message>
-        <location filename="../tools/custom_logging.py" line="57" />
-        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
         <location filename="../definitions/osm.py" line="88" />
         <source>And</source>
         <translation>Та</translation>
@@ -60,331 +55,9 @@
         <translation>Або</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="58" />
-        <location filename="../ui/quick_query_panel.py" line="79" />
-        <source>In</source>
-        <translation>З</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="59" />
-        <location filename="../ui/quick_query_panel.py" line="80" />
-        <source>Around</source>
-        <translation>Навколо</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="49" />
-        <location filename="../ui/map_preset_panel.py" line="60" />
-        <location filename="../ui/quick_query_panel.py" line="81" />
-        <source>Canvas Extent</source>
-        <translation>Екстент полотна</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="50" />
-        <location filename="../ui/map_preset_panel.py" line="61" />
-        <location filename="../ui/quick_query_panel.py" line="82" />
-        <source>Layer Extent</source>
-        <translation>Екстент шару</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="62" />
-        <location filename="../ui/quick_query_panel.py" line="83" />
-        <source>Not Spatial</source>
-        <translation>Не просторовий</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="146" />
-        <source>Save query in a new preset</source>
-        <translation>Зберегти запит в нову заготовку</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="151" />
-        <source>Save and add query to an existing preset</source>
-        <translation>Зберегти та додати запит до наявної заготовки</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="202" />
-        <source>allKeys</source>
-        <translation>allKeys</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="255" />
-        <source>Add in an existing preset</source>
-        <translation>Додати до наявної заготовки</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="256" />
-        <source>Please select the preset in which the query will be added:</source>
-        <translation>Оберіть заготовку до якої запит буде доданий:</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="192" />
-        <location filename="../ui/map_preset_panel.py" line="115" />
-        <location filename="../ui/quick_query_panel.py" line="328" />
-        <source>No description</source>
-        <translation>Немає опису</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="339" />
-        <source>Run the query</source>
-        <translation>Виконати запит</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="340" />
-        <source>Save this query in a new preset</source>
-        <translation>Зберегти цей запит в нову заготовку</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="172" />
-        <source>Successful query, {} layer(s) has been loaded.</source>
-        <translation>Запит виконано, {} шар(и) було завантажено.</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="176" />
-        <source>No result</source>
-        <translation>Даних немає</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="178" />
-        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
+        <location filename="../tools/custom_logging.py" line="57" />
+        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="51" />
-        <source>Select an OSM/PBF file</source>
-        <translation>Оберіть файл OSM/PBF</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="57" />
-        <source>Select OSM conf file</source>
-        <translation>Оберіть файл налаштувань OSM</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="222" />
-        <location filename="../ui/osm_file_panel.py" line="210" />
-        <source>Successful query</source>
-        <translation>Запит виконано</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="203" />
-        <source>Edit the preset</source>
-        <translation>Редагувати заготовку</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="204" />
-        <source>Delete the preset</source>
-        <translation>Вилучити заготовку</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="247" />
-        <source>Confirm preset deletion</source>
-        <translation>Підтвердить вилучення заготовки</translation>
-    </message>
-    <message>
-        <location filename="../ui/map_preset_panel.py" line="248" />
-        <source>Are you sure you want to delete the preset '{name}'?</source>
-        <translation>Ви дійсно бажаєте вилучити заготовку '{name}'?</translation>
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="52" />
-        <source>Add a new server in the list</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="53" />
-        <source>Remove the selected server from the list</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="140" />
-        <source>Please enter a URL.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="144" />
-        <source>The URL must begin with “http”.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="149" />
-        <source>This server is already in the list.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/configuration_panel.py" line="182" />
-        <source>Please select a server from the list.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="45" />
-        <source>Query on all keys</source>
-        <translation>Запит для всіх ключів</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="46" />
-        <source>Query on all values</source>
-        <translation>Запит для всіх значень</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="94" />
-        <source>Not mandatory. Ex: bakery</source>
-        <translation>Необов'язково, напр: bakery</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="128" />
-        <source>Add a line below.</source>
-        <translation>Додати рядок нижче.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="132" />
-        <source>Remove the line.</source>
-        <translation>Вилучити рядок.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="143" />
-        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="160" />
-        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
-        <translation>Ключі OSM. Якщо не вказано будуть отримані всі ключі.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="181" />
-        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
-        <translation>Значення OSM. Якщо не вказано будуть отримані всі значення.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="119" />
-        <location filename="../ui/dialog.py" line="167" />
-        <source>Reload the query in a new file</source>
-        <translation>Перезавантажити запит у новий файл</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="244" />
-        <source>A critical error occurred, this is the traceback:</source>
-        <translation>Виникла критична помилка:</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="251" />
-        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="298" />
-        <source>Open log panel</source>
-        <translation>Відкрити панель журналу</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="302" />
-        <source>More details</source>
-        <translation>Докладніше</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="55" />
-        <source>Add a new query to the map preset</source>
-        <translation>Додати новий запит до заготовки мапи</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="60" />
-        <source>Remove the selected query from the map preset</source>
-        <translation>Вилучити виділений запит із заготовки мапи</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="73" />
-        <location filename="../ui/edit_preset.py" line="79" />
-        <source>Save to temporary file</source>
-        <translation>Зберегти у тимчасовий файл</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="115" />
-        <source>Rename</source>
-        <translation>Змінити назву</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="116" />
-        <source>Delete</source>
-        <translation>Вилучити</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="137" />
-        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="144" />
-        <source>The name of QML files must follow this convention</source>
-        <translation>Назва файлу QML має відповідати наступним вимогам</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="147" />
-        <source>name of the preset</source>
-        <translation>назва заготовки</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="149" />
-        <source>name of the query</source>
-        <translation>назва запиту</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="151" />
-        <source>geometry</source>
-        <translation>геометрія</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="154" />
-        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
-        <translation>Ці параметри розділяються '_' і тип геометрії має бути серед них:</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="161" />
-        <source>For the current preset "{file_name}"</source>
-        <translation>Для поточної заготовки "{file_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="163" />
-        <source>and the current query "{query_name}"</source>
-        <translation>та поточного запиту "{query_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="165" />
-        <source>this is the list of filenames you can use</source>
-        <translation>це перелік назв файлів які ви можете використовувати</translation>
-    </message>
-    <message>
-        <location filename="../core/utilities/query_saved.py" line="251" />
-        <location filename="../core/utilities/query_saved.py" line="229" />
-        <location filename="../core/utilities/query_saved.py" line="179" />
-        <location filename="../quick_osm_processing/build_input.py" line="100" />
-        <location filename="../ui/edit_preset.py" line="303" />
-        <location filename="../ui/edit_preset.py" line="258" />
-        <source>Query</source>
-        <translation>Запит</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="283" />
-        <source>Confirm query deletion</source>
-        <translation>Підтвердить вилучення запиту</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="284" />
-        <source>Are you sure you want to delete the query '{name}'?</source>
-        <translation>Ви дійсно бажаєте вилучити запит '{name}'?</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>Rename the query</source>
-        <translation>Змінити назву запита</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>New name:</source>
-        <translation>Нова назва:</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="76" />
-        <source>Select a directory</source>
-        <translation>Обрати теку</translation>
     </message>
     <message>
         <location filename="../quick_osm_processing/build_input.py" line="51" />
@@ -405,6 +78,16 @@
         <location filename="../quick_osm_processing/build_input.py" line="63" />
         <source>The Overpass API server to use to build the encoded URL.</source>
         <translation>URL сервера Overpass API до якого надсилатимуться запити.</translation>
+    </message>
+    <message>
+        <location filename="../core/utilities/query_saved.py" line="251" />
+        <location filename="../core/utilities/query_saved.py" line="229" />
+        <location filename="../core/utilities/query_saved.py" line="179" />
+        <location filename="../ui/edit_preset.py" line="303" />
+        <location filename="../ui/edit_preset.py" line="258" />
+        <location filename="../quick_osm_processing/build_input.py" line="100" />
+        <source>Query</source>
+        <translation>Запит</translation>
     </message>
     <message>
         <location filename="../quick_osm_processing/build_input.py" line="102" />
@@ -557,12 +240,38 @@
         <translation>Завантажити дані OSM з запиту для екстенту</translation>
     </message>
     <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
+        <source>Decorate a layer from OSM</source>
+        <translation>Застосувати до шару стиль OSM</translation>
+    </message>
+    <message>
         <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
         <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
         <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
         <source>Advanced</source>
         <translation>Розширено</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
+        <source>Decorate the layer as an QuickOSM output.</source>
+        <translation>Застосувати до шару стиль виводу QuickOSM.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
+        <source>Layer</source>
+        <translation>Шар</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
+        <source>Output layer</source>
+        <translation>Вихідний шар</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="165" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
+        <source>© OpenStreetMap contributors</source>
+        <translation>© Учасники OpenStreetMap</translation>
     </message>
     <message>
         <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
@@ -617,51 +326,466 @@
         <translation>Виводити інші зв'язки</translation>
     </message>
     <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
-        <source>Decorate a layer from OSM</source>
-        <translation>Застосувати до шару стиль OSM</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
-        <source>Decorate the layer as an QuickOSM output.</source>
-        <translation>Застосувати до шару стиль виводу QuickOSM.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
-        <source>Layer</source>
-        <translation>Шар</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
-        <source>Output layer</source>
-        <translation>Вихідний шар</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="165" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
-        <source>© OpenStreetMap contributors</source>
-        <translation>© Учасники OpenStreetMap</translation>
-    </message>
-    <message>
         <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
         <source>Build raw query</source>
         <translation>Створити необроблений запит</translation>
     </message>
     <message>
-        <location filename="../core/query_preparation.py" line="142" />
-        <location filename="../core/query_preparation.py" line="121" />
-        <source>Missing extent parameter.</source>
-        <translation>Відсутні параметри екстенту.</translation>
+        <location filename="../ui/osm_file_panel.py" line="51" />
+        <source>Select an OSM/PBF file</source>
+        <translation>Оберіть файл OSM/PBF</translation>
     </message>
     <message>
-        <location filename="../core/query_preparation.py" line="168" />
-        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
+        <location filename="../ui/osm_file_panel.py" line="57" />
+        <source>Select OSM conf file</source>
+        <translation>Оберіть файл налаштувань OSM</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="222" />
+        <location filename="../ui/osm_file_panel.py" line="210" />
+        <source>Successful query</source>
+        <translation>Запит виконано</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="81" />
+        <location filename="../ui/map_preset_panel.py" line="60" />
+        <location filename="../ui/query_panel.py" line="49" />
+        <source>Canvas Extent</source>
+        <translation>Екстент полотна</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="82" />
+        <location filename="../ui/map_preset_panel.py" line="61" />
+        <location filename="../ui/query_panel.py" line="50" />
+        <source>Layer Extent</source>
+        <translation>Екстент шару</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="119" />
+        <location filename="../ui/dialog.py" line="167" />
+        <source>Reload the query in a new file</source>
+        <translation>Перезавантажити запит у новий файл</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="244" />
+        <source>A critical error occurred, this is the traceback:</source>
+        <translation>Виникла критична помилка:</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="251" />
+        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../core/query_preparation.py" line="226" />
-        <source>WKT detected for "geocodeCoords".</source>
-        <translation>виявлено WKT у "geocodeCoords".</translation>
+        <location filename="../ui/dialog.py" line="298" />
+        <source>Open log panel</source>
+        <translation>Відкрити панель журналу</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="302" />
+        <source>More details</source>
+        <translation>Докладніше</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="45" />
+        <source>Query on all keys</source>
+        <translation>Запит для всіх ключів</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="46" />
+        <source>Query on all values</source>
+        <translation>Запит для всіх значень</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="94" />
+        <source>Not mandatory. Ex: bakery</source>
+        <translation>Необов'язково, напр: bakery</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="128" />
+        <source>Add a line below.</source>
+        <translation>Додати рядок нижче.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="132" />
+        <source>Remove the line.</source>
+        <translation>Вилучити рядок.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="143" />
+        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="160" />
+        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
+        <translation>Ключі OSM. Якщо не вказано будуть отримані всі ключі.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="181" />
+        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
+        <translation>Значення OSM. Якщо не вказано будуть отримані всі значення.</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="172" />
+        <source>Successful query, {} layer(s) has been loaded.</source>
+        <translation>Запит виконано, {} шар(и) було завантажено.</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="176" />
+        <source>No result</source>
+        <translation>Даних немає</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="178" />
+        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="55" />
+        <source>Add a new query to the map preset</source>
+        <translation>Додати новий запит до заготовки мапи</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="60" />
+        <source>Remove the selected query from the map preset</source>
+        <translation>Вилучити виділений запит із заготовки мапи</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="73" />
+        <location filename="../ui/edit_preset.py" line="79" />
+        <source>Save to temporary file</source>
+        <translation>Зберегти у тимчасовий файл</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="115" />
+        <source>Rename</source>
+        <translation>Змінити назву</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="116" />
+        <source>Delete</source>
+        <translation>Вилучити</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="137" />
+        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="144" />
+        <source>The name of QML files must follow this convention</source>
+        <translation>Назва файлу QML має відповідати наступним вимогам</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="147" />
+        <source>name of the preset</source>
+        <translation>назва заготовки</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="149" />
+        <source>name of the query</source>
+        <translation>назва запиту</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="151" />
+        <source>geometry</source>
+        <translation>геометрія</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="154" />
+        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
+        <translation>Ці параметри розділяються '_' і тип геометрії має бути серед них:</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="161" />
+        <source>For the current preset "{file_name}"</source>
+        <translation>Для поточної заготовки "{file_name}"</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="163" />
+        <source>and the current query "{query_name}"</source>
+        <translation>та поточного запиту "{query_name}"</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="165" />
+        <source>this is the list of filenames you can use</source>
+        <translation>це перелік назв файлів які ви можете використовувати</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="283" />
+        <source>Confirm query deletion</source>
+        <translation>Підтвердить вилучення запиту</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="284" />
+        <source>Are you sure you want to delete the query '{name}'?</source>
+        <translation>Ви дійсно бажаєте вилучити запит '{name}'?</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>Rename the query</source>
+        <translation>Змінити назву запита</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>New name:</source>
+        <translation>Нова назва:</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="79" />
+        <location filename="../ui/map_preset_panel.py" line="58" />
+        <source>In</source>
+        <translation>З</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="80" />
+        <location filename="../ui/map_preset_panel.py" line="59" />
+        <source>Around</source>
+        <translation>Навколо</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="83" />
+        <location filename="../ui/map_preset_panel.py" line="62" />
+        <source>Not Spatial</source>
+        <translation>Не просторовий</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="328" />
+        <location filename="../ui/map_preset_panel.py" line="192" />
+        <location filename="../ui/map_preset_panel.py" line="115" />
+        <source>No description</source>
+        <translation>Немає опису</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="203" />
+        <source>Edit the preset</source>
+        <translation>Редагувати заготовку</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="204" />
+        <source>Delete the preset</source>
+        <translation>Вилучити заготовку</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="247" />
+        <source>Confirm preset deletion</source>
+        <translation>Підтвердить вилучення заготовки</translation>
+    </message>
+    <message>
+        <location filename="../ui/map_preset_panel.py" line="248" />
+        <source>Are you sure you want to delete the preset '{name}'?</source>
+        <translation>Ви дійсно бажаєте вилучити заготовку '{name}'?</translation>
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="52" />
+        <source>Add a new server in the list</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="53" />
+        <source>Remove the selected server from the list</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="140" />
+        <source>Please enter a URL.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="144" />
+        <source>The URL must begin with “http”.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="149" />
+        <source>This server is already in the list.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/configuration_panel.py" line="182" />
+        <source>Please select a server from the list.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="146" />
+        <source>Save query in a new preset</source>
+        <translation>Зберегти запит в нову заготовку</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="151" />
+        <source>Save and add query to an existing preset</source>
+        <translation>Зберегти та додати запит до наявної заготовки</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="202" />
+        <source>allKeys</source>
+        <translation>allKeys</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="255" />
+        <source>Add in an existing preset</source>
+        <translation>Додати до наявної заготовки</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="256" />
+        <source>Please select the preset in which the query will be added:</source>
+        <translation>Оберіть заготовку до якої запит буде доданий:</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="339" />
+        <source>Run the query</source>
+        <translation>Виконати запит</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="340" />
+        <source>Save this query in a new preset</source>
+        <translation>Зберегти цей запит в нову заготовку</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="76" />
+        <source>Select a directory</source>
+        <translation>Обрати теку</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="36" />
+        <source>OpenStreetMap Browser</source>
+        <translation>Оглядач OpenStreetMap</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="62" />
+        <source>User default editor</source>
+        <translation>Використовувати типовий редактор</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="104" />
+        <source>Sketchline</source>
+        <translation>Sketchline</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="155" />
+        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
+        <translation>Поле '{fieldname}' цього елемента порожнє.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="192" />
+        <source>The JOSM remote seems to be disabled.</source>
+        <translation>Схоже що Дистанційне керування JOSM вимкнене.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="218" />
+        <source>Sorry, this field is empty for this entity.</source>
+        <translation>Це поле для цього елемента порожнє.</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="233" />
+        <source>Prepare outputs</source>
+        <translation>Підготовка виводу</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="238" />
+        <source>Downloading data from Overpass {server_name}</source>
+        <translation>Завантаження даних з Overpass {server_name}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="46" />
+        <source>Bad request OverpassAPI.</source>
+        <translation>Помилковий запит Overpass API.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="58" />
+        <source>OverpassAPI timeout, try again later or a smaller query.</source>
+        <translation>Вичерпано час Overpass API, спробуйте згодом або запитуйте менше даних.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="67" />
+        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
+        <translation>Overpass API перевантажений запитами, спробуйте згодом або запитуйте менше даних.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="77" />
+        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
+        <translation>Вичерпано обсяг пам'яті Overpass API, спробуйте інший запит або запитуйте менше даних.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="78" />
+        <source>The server would need more or less {number} {unit} of RAM.</source>
+        <translation>Серверу буде потрібно десь {number} {unit} RAM.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="88" />
+        <source>Overpass error: {message}</source>
+        <translation>Помилка Overpass: {message}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="109" />
+        <source>Error while building the query</source>
+        <translation>Помилка створення запиту</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="119" />
+        <source>The query is not supported by the plugin because of : {key}</source>
+        <translation>Запит не підтримується втулком: {key}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="137" />
+        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
+        <translation>Номінатім не знайшов даних для місця з назвою "{place_name}".</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="152" />
+        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
+        <translation>Місця з назвою "{place_name}" серед {osm_type} OSM не знайдено.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="156" />
+        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="172" />
+        <source>The file does not exist.</source>
+        <translation>Файла не існує.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="183" />
+        <source>The output directory does not exist.</source>
+        <translation>Вихідної теки не існує.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="192" />
+        <source>The output file already exist, set a prefix.</source>
+        <translation>Вихідний файл вже існує, використовуйте префікс.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="205" />
+        <source>The layer combobox is empty.</source>
+        <translation>Поле вибору шарів порожне</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="214" />
+        <source>A parameter is missing :</source>
+        <translation>Відсутній параметр:</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="224" />
+        <source>None of the preset is selected. You can't run nothing.</source>
+        <translation>Жодної заготовки не обрано.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="232" />
+        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="245" />
+        <source>No OSM objects selected. Please select one.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="254" />
+        <source>No outputs selected. Please select one.</source>
+        <translation>Не обрано жодного типу вихідних даних.</translation>
     </message>
     <message>
         <location filename="../core/query_factory.py" line="26" />
@@ -790,144 +914,20 @@
         <translation>полотно чи екстент шару</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="36" />
-        <source>OpenStreetMap Browser</source>
-        <translation>Оглядач OpenStreetMap</translation>
+        <location filename="../core/query_preparation.py" line="142" />
+        <location filename="../core/query_preparation.py" line="121" />
+        <source>Missing extent parameter.</source>
+        <translation>Відсутні параметри екстенту.</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="62" />
-        <source>User default editor</source>
-        <translation>Використовувати типовий редактор</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="104" />
-        <source>Sketchline</source>
-        <translation>Sketchline</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="155" />
-        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
-        <translation>Поле '{fieldname}' цього елемента порожнє.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="192" />
-        <source>The JOSM remote seems to be disabled.</source>
-        <translation>Схоже що Дистанційне керування JOSM вимкнене.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="218" />
-        <source>Sorry, this field is empty for this entity.</source>
-        <translation>Це поле для цього елемента порожнє.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="46" />
-        <source>Bad request OverpassAPI.</source>
-        <translation>Помилковий запит Overpass API.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="58" />
-        <source>OverpassAPI timeout, try again later or a smaller query.</source>
-        <translation>Вичерпано час Overpass API, спробуйте згодом або запитуйте менше даних.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="67" />
-        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
-        <translation>Overpass API перевантажений запитами, спробуйте згодом або запитуйте менше даних.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="77" />
-        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
-        <translation>Вичерпано обсяг пам'яті Overpass API, спробуйте інший запит або запитуйте менше даних.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="78" />
-        <source>The server would need more or less {number} {unit} of RAM.</source>
-        <translation>Серверу буде потрібно десь {number} {unit} RAM.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="88" />
-        <source>Overpass error: {message}</source>
-        <translation>Помилка Overpass: {message}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="109" />
-        <source>Error while building the query</source>
-        <translation>Помилка створення запиту</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="119" />
-        <source>The query is not supported by the plugin because of : {key}</source>
-        <translation>Запит не підтримується втулком: {key}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="137" />
-        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
-        <translation>Номінатім не знайшов даних для місця з назвою "{place_name}".</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="152" />
-        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
-        <translation>Місця з назвою "{place_name}" серед {osm_type} OSM не знайдено.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="156" />
-        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
+        <location filename="../core/query_preparation.py" line="168" />
+        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../core/exceptions.py" line="172" />
-        <source>The file does not exist.</source>
-        <translation>Файла не існує.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="183" />
-        <source>The output directory does not exist.</source>
-        <translation>Вихідної теки не існує.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="192" />
-        <source>The output file already exist, set a prefix.</source>
-        <translation>Вихідний файл вже існує, використовуйте префікс.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="205" />
-        <source>The layer combobox is empty.</source>
-        <translation>Поле вибору шарів порожне</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="214" />
-        <source>A parameter is missing :</source>
-        <translation>Відсутній параметр:</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="224" />
-        <source>None of the preset is selected. You can't run nothing.</source>
-        <translation>Жодної заготовки не обрано.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="232" />
-        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="245" />
-        <source>No OSM objects selected. Please select one.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="254" />
-        <source>No outputs selected. Please select one.</source>
-        <translation>Не обрано жодного типу вихідних даних.</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="233" />
-        <source>Prepare outputs</source>
-        <translation>Підготовка виводу</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="238" />
-        <source>Downloading data from Overpass {server_name}</source>
-        <translation>Завантаження даних з Overpass {server_name}</translation>
+        <location filename="../core/query_preparation.py" line="226" />
+        <source>WKT detected for "geocodeCoords".</source>
+        <translation>виявлено WKT у "geocodeCoords".</translation>
     </message>
     <message>
         <location filename="../core/utilities/tools.py" line="92" />
