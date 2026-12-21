@@ -45,93 +45,105 @@
         <translation>Chcę przeczytać o prawach autorskich</translation>
     </message>
     <message>
-        <location filename="../tools/custom_logging.py" line="57" />
-        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
+        <location filename="../ui/edit_preset.py" line="55" />
+        <source>Add a new query to the map preset</source>
+        <translation>Dodaj nowe zapytanie do ustawienia wstępnego mapy.</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="60" />
+        <source>Remove the selected query from the map preset</source>
+        <translation>Usuń wybrane zapytanie z ustawień wstępnych mapy</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="73" />
+        <location filename="../ui/edit_preset.py" line="79" />
+        <source>Save to temporary file</source>
+        <translation>Zapisz plik tymczasowy</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="115" />
+        <source>Rename</source>
+        <translation>Zmień nazwę</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="116" />
+        <source>Delete</source>
+        <translation>Usuń</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="137" />
+        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../definitions/osm.py" line="88" />
-        <source>And</source>
-        <translation>I</translation>
+        <location filename="../ui/edit_preset.py" line="144" />
+        <source>The name of QML files must follow this convention</source>
+        <translation>Nazwy plików QML muszą spełniać warunki konwencji nazewnicta</translation>
     </message>
     <message>
-        <location filename="../definitions/osm.py" line="91" />
-        <source>Or</source>
-        <translation>LUB</translation>
+        <location filename="../ui/edit_preset.py" line="147" />
+        <source>name of the preset</source>
+        <translation>Nazwa ustawienia wstępnego</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="58" />
-        <location filename="../ui/quick_query_panel.py" line="79" />
-        <source>In</source>
-        <translation>W</translation>
+        <location filename="../ui/edit_preset.py" line="149" />
+        <source>name of the query</source>
+        <translation>Nazwa zapytania</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="59" />
-        <location filename="../ui/quick_query_panel.py" line="80" />
-        <source>Around</source>
-        <translation>Wokół</translation>
+        <location filename="../ui/edit_preset.py" line="151" />
+        <source>geometry</source>
+        <translation>geometria</translation>
     </message>
     <message>
-        <location filename="../ui/query_panel.py" line="49" />
-        <location filename="../ui/map_preset_panel.py" line="60" />
-        <location filename="../ui/quick_query_panel.py" line="81" />
-        <source>Canvas Extent</source>
-        <translation>Obszar roboczy</translation>
+        <location filename="../ui/edit_preset.py" line="154" />
+        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
+        <translation>Te parametry są oddzielone znakiem '_' i geometria musi być jedną z tych wartości:</translation>
     </message>
     <message>
-        <location filename="../ui/query_panel.py" line="50" />
-        <location filename="../ui/map_preset_panel.py" line="61" />
-        <location filename="../ui/quick_query_panel.py" line="82" />
-        <source>Layer Extent</source>
-        <translation>Zakres warstwy</translation>
+        <location filename="../ui/edit_preset.py" line="161" />
+        <source>For the current preset "{file_name}"</source>
+        <translation>Dla obecnego ustawienia wstępnego "{file_name}"</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="62" />
-        <location filename="../ui/quick_query_panel.py" line="83" />
-        <source>Not Spatial</source>
-        <translation>Nieprzestrzenne</translation>
+        <location filename="../ui/edit_preset.py" line="163" />
+        <source>and the current query "{query_name}"</source>
+        <translation>i aktualne zapytanie "{query_name}"</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="146" />
-        <source>Save query in a new preset</source>
-        <translation>Zapisz zapytanie jako nową kompozycję</translation>
+        <location filename="../ui/edit_preset.py" line="165" />
+        <source>this is the list of filenames you can use</source>
+        <translation>Lista nazw plików, których możesz użyć.</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="151" />
-        <source>Save and add query to an existing preset</source>
-        <translation>Zapisz i dodaj zapytanie do istniejącej kompozycji</translation>
+        <location filename="../quick_osm_processing/build_input.py" line="100" />
+        <location filename="../core/utilities/query_saved.py" line="251" />
+        <location filename="../core/utilities/query_saved.py" line="229" />
+        <location filename="../core/utilities/query_saved.py" line="179" />
+        <location filename="../ui/edit_preset.py" line="303" />
+        <location filename="../ui/edit_preset.py" line="258" />
+        <source>Query</source>
+        <translation>Pytanie</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="202" />
-        <source>allKeys</source>
-        <translation>Wszystkie Klucze</translation>
+        <location filename="../ui/edit_preset.py" line="283" />
+        <source>Confirm query deletion</source>
+        <translation>Potwierdź usunięcie zapytania</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="255" />
-        <source>Add in an existing preset</source>
-        <translation>Dodaj do istniejącej kompozycji</translation>
+        <location filename="../ui/edit_preset.py" line="284" />
+        <source>Are you sure you want to delete the query '{name}'?</source>
+        <translation>Jesteś pewien, że chcesz skasować zapytanie '{name}'?</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="256" />
-        <source>Please select the preset in which the query will be added:</source>
-        <translation>Wybierz kompozycję, do której zostanie dodane zapytanie:</translation>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>Rename the query</source>
+        <translation>Zmień nazwę zapytania</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="192" />
-        <location filename="../ui/map_preset_panel.py" line="115" />
-        <location filename="../ui/quick_query_panel.py" line="328" />
-        <source>No description</source>
-        <translation>Brak opisu</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="339" />
-        <source>Run the query</source>
-        <translation>Uruchom zapytanie</translation>
-    </message>
-    <message>
-        <location filename="../ui/quick_query_panel.py" line="340" />
-        <source>Save this query in a new preset</source>
-        <translation>Zapisz to zapytanie jako nową kompozycję</translation>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>New name:</source>
+        <translation>Nowa nazwa:</translation>
     </message>
     <message>
         <location filename="../ui/base_overpass_panel.py" line="172" />
@@ -165,6 +177,45 @@
         <translation>Zapytanie udane.</translation>
     </message>
     <message>
+        <location filename="../ui/quick_query_panel.py" line="79" />
+        <location filename="../ui/map_preset_panel.py" line="58" />
+        <source>In</source>
+        <translation>W</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="80" />
+        <location filename="../ui/map_preset_panel.py" line="59" />
+        <source>Around</source>
+        <translation>Wokół</translation>
+    </message>
+    <message>
+        <location filename="../ui/query_panel.py" line="49" />
+        <location filename="../ui/quick_query_panel.py" line="81" />
+        <location filename="../ui/map_preset_panel.py" line="60" />
+        <source>Canvas Extent</source>
+        <translation>Obszar roboczy</translation>
+    </message>
+    <message>
+        <location filename="../ui/query_panel.py" line="50" />
+        <location filename="../ui/quick_query_panel.py" line="82" />
+        <location filename="../ui/map_preset_panel.py" line="61" />
+        <source>Layer Extent</source>
+        <translation>Zakres warstwy</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="83" />
+        <location filename="../ui/map_preset_panel.py" line="62" />
+        <source>Not Spatial</source>
+        <translation>Nieprzestrzenne</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="328" />
+        <location filename="../ui/map_preset_panel.py" line="192" />
+        <location filename="../ui/map_preset_panel.py" line="115" />
+        <source>No description</source>
+        <translation>Brak opisu</translation>
+    </message>
+    <message>
         <location filename="../ui/map_preset_panel.py" line="203" />
         <source>Edit the preset</source>
         <translation>Edytuj kompozycję</translation>
@@ -183,6 +234,37 @@
         <location filename="../ui/map_preset_panel.py" line="248" />
         <source>Are you sure you want to delete the preset '{name}'?</source>
         <translation>Czy na pewno chcesz usunąć ustawienie wstępne '{name}'?</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="76" />
+        <source>Select a directory</source>
+        <translation>Wybierz katalog</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="119" />
+        <location filename="../ui/dialog.py" line="167" />
+        <source>Reload the query in a new file</source>
+        <translation>Wykonaj zapytanie ponownie w nowym pliku</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="244" />
+        <source>A critical error occurred, this is the traceback:</source>
+        <translation>Wystąpił błąd krytyczny, prześledź:</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="251" />
+        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="298" />
+        <source>Open log panel</source>
+        <translation>Otwórz panel dziennika</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="302" />
+        <source>More details</source>
+        <translation>Więcej szczegółów</translation>
     </message>
     <message>
         <location filename="../ui/configuration_panel.py" line="52" />
@@ -255,413 +337,44 @@
         <translation>Wartość OSM do pobrania. Jeżeli pusta, wszystkie wartości będą pobrane.</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="119" />
-        <location filename="../ui/dialog.py" line="167" />
-        <source>Reload the query in a new file</source>
-        <translation>Wykonaj zapytanie ponownie w nowym pliku</translation>
+        <location filename="../ui/quick_query_panel.py" line="146" />
+        <source>Save query in a new preset</source>
+        <translation>Zapisz zapytanie jako nową kompozycję</translation>
     </message>
     <message>
-        <location filename="../ui/dialog.py" line="244" />
-        <source>A critical error occurred, this is the traceback:</source>
-        <translation>Wystąpił błąd krytyczny, prześledź:</translation>
+        <location filename="../ui/quick_query_panel.py" line="151" />
+        <source>Save and add query to an existing preset</source>
+        <translation>Zapisz i dodaj zapytanie do istniejącej kompozycji</translation>
     </message>
     <message>
-        <location filename="../ui/dialog.py" line="251" />
-        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
+        <location filename="../ui/quick_query_panel.py" line="202" />
+        <source>allKeys</source>
+        <translation>Wszystkie Klucze</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="255" />
+        <source>Add in an existing preset</source>
+        <translation>Dodaj do istniejącej kompozycji</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="256" />
+        <source>Please select the preset in which the query will be added:</source>
+        <translation>Wybierz kompozycję, do której zostanie dodane zapytanie:</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="339" />
+        <source>Run the query</source>
+        <translation>Uruchom zapytanie</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="340" />
+        <source>Save this query in a new preset</source>
+        <translation>Zapisz to zapytanie jako nową kompozycję</translation>
+    </message>
+    <message>
+        <location filename="../tools/custom_logging.py" line="57" />
+        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="298" />
-        <source>Open log panel</source>
-        <translation>Otwórz panel dziennika</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="302" />
-        <source>More details</source>
-        <translation>Więcej szczegółów</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="55" />
-        <source>Add a new query to the map preset</source>
-        <translation>Dodaj nowe zapytanie do ustawienia wstępnego mapy.</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="60" />
-        <source>Remove the selected query from the map preset</source>
-        <translation>Usuń wybrane zapytanie z ustawień wstępnych mapy</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="73" />
-        <location filename="../ui/edit_preset.py" line="79" />
-        <source>Save to temporary file</source>
-        <translation>Zapisz plik tymczasowy</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="115" />
-        <source>Rename</source>
-        <translation>Zmień nazwę</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="116" />
-        <source>Delete</source>
-        <translation>Usuń</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="137" />
-        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="144" />
-        <source>The name of QML files must follow this convention</source>
-        <translation>Nazwy plików QML muszą spełniać warunki konwencji nazewnicta</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="147" />
-        <source>name of the preset</source>
-        <translation>Nazwa ustawienia wstępnego</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="149" />
-        <source>name of the query</source>
-        <translation>Nazwa zapytania</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="151" />
-        <source>geometry</source>
-        <translation>geometria</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="154" />
-        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
-        <translation>Te parametry są oddzielone znakiem '_' i geometria musi być jedną z tych wartości:</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="161" />
-        <source>For the current preset "{file_name}"</source>
-        <translation>Dla obecnego ustawienia wstępnego "{file_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="163" />
-        <source>and the current query "{query_name}"</source>
-        <translation>i aktualne zapytanie "{query_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="165" />
-        <source>this is the list of filenames you can use</source>
-        <translation>Lista nazw plików, których możesz użyć.</translation>
-    </message>
-    <message>
-        <location filename="../core/utilities/query_saved.py" line="251" />
-        <location filename="../core/utilities/query_saved.py" line="229" />
-        <location filename="../core/utilities/query_saved.py" line="179" />
-        <location filename="../quick_osm_processing/build_input.py" line="100" />
-        <location filename="../ui/edit_preset.py" line="303" />
-        <location filename="../ui/edit_preset.py" line="258" />
-        <source>Query</source>
-        <translation>Pytanie</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="283" />
-        <source>Confirm query deletion</source>
-        <translation>Potwierdź usunięcie zapytania</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="284" />
-        <source>Are you sure you want to delete the query '{name}'?</source>
-        <translation>Jesteś pewien, że chcesz skasować zapytanie '{name}'?</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>Rename the query</source>
-        <translation>Zmień nazwę zapytania</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>New name:</source>
-        <translation>Nowa nazwa:</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="76" />
-        <source>Select a directory</source>
-        <translation>Wybierz katalog</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="51" />
-        <source>Timeout</source>
-        <translation>Czas minął</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="54" />
-        <source>The timeout to use for the Overpass API.</source>
-        <translation>Limit czasowy braku aktywności dla Overpass API.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="60" />
-        <source>Overpass server</source>
-        <translation>Serwer Overpass</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="63" />
-        <source>The Overpass API server to use to build the encoded URL.</source>
-        <translation>Serwer Overpass API używany do budowy kodowanych URL.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="102" />
-        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
-        <translation>Zapytanie XML lub OQL do wysłania do Overpass API. Może zawierać kilka tokenów {{}} </translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="114" />
-        <source>Extent, if "{{bbox}}" in the query</source>
-        <translation>Zasięg, jeżeli "{{bbox}}" jest w zapytaniu</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="119" />
-        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
-        <translation>Jeżeli zapytanie ma token {{bbox}}, to rozszerzenie będzie użyte do wymiany.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="126" />
-        <source>Area (if {{geocodeArea}} in the query)</source>
-        <translation>Obszar (jeżeli {{geocodeArea}} w tym zapytaniu)</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="129" />
-        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
-        <translation>Jeśli zapytanie zawiera token {{geocodeArea}}, użyte zostanie to miejsce.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="160" />
-        <source>Key, default to all keys</source>
-        <translation>Klucz, domyślny dla wszystkich kluczy.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="162" />
-        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="172" />
-        <source>Value, default to all values</source>
-        <translation>Wartość, domyślna dla wszystkich wartości.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="174" />
-        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="185" />
-        <source>Operator types to combine multiple keys and values with</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="190" />
-        <source>The logical operators used to combine keys and values, if there are multiple.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="218" />
-        <source>Inside the area</source>
-        <translation>Wewnątrz obszaru</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="219" />
-        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="247" />
-        <source>Distance (meters)</source>
-        <translation>Odległość (metry)</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="249" />
-        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="279" />
-        <source>Extent</source>
-        <translation>Zasięg</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="280" />
-        <source>The extent as a rectangle to use when building the query.</source>
-        <translation>Zasięg jako prostokąt do użycia podczas budowania zapytania.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
-        <source>Fetch the OSM data that match the request.</source>
-        <translation>Pobierz dane OSM, które pasują do zapytania.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
-        <source>Output file</source>
-        <translation>Plik wyjściowy</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
-        <source>Path where the file will be download.</source>
-        <translation>Ścieżka do pobrania pliku. </translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
-        <source>Output points</source>
-        <translation>Punkty wyjściowe</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
-        <source>Output lines</source>
-        <translation>Linie wyjściowe</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
-        <source>Output multilinestrings</source>
-        <translation>Multilinie wyjściowe</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
-        <source>Output multipolygons</source>
-        <translation>Multipoligony wyjściowe</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
-        <source>Download OSM data from a raw query</source>
-        <translation>Pobierz dane OSM z surowego zapytania</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
-        <source>Download OSM data from a not spatial query</source>
-        <translation>Pobierz dane OSM z nieprzestrzennego zapytania</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
-        <source>Download OSM data from query in an area</source>
-        <translation>Pobierz dane OSM z zapytania w podanym miejscu</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
-        <source>Download OSM data from a query around an area</source>
-        <translation>Pobierz dane OSM z zapytania wokół podanego miejsca</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
-        <source>Download OSM data from a query in an extent</source>
-        <translation>Pobierz dane OSM z zapytania w zakresie przestrzennym</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
-        <source>Advanced</source>
-        <translation>Zaawansowane</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
-        <source>Query as encoded URL</source>
-        <translation>Zapytanie jako zakodowany URL</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
-        <source>Raw query as OQL</source>
-        <translation>Surowe zapytanie jako OQL</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
-        <source>Build query by attribute only</source>
-        <translation>Generuj zapytanie tylko wg atrybutów</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
-        <source>Build query inside an area</source>
-        <translation>Zbuduj zapytanie w obszarze</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
-        <source>Build query around an area</source>
-        <translation>Generuj zapytanie wokół obszaru</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
-        <source>Build query inside an extent</source>
-        <translation>Zbuduj zapytanie w zasięgu</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
-        <source>The extension can be a OSM or PBF file.</source>
-        <translation>Rozszerzenie może być plikiem OSM lub PBF</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
-        <source>OSM configuration</source>
-        <translation>Konfiguracja OSM</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
-        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
-        <source>Output other relations</source>
-        <translation>Wyjście innych relacji</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
-        <source>Decorate a layer from OSM</source>
-        <translation>Udekoruj warstwę z OSM</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
-        <source>Decorate the layer as an QuickOSM output.</source>
-        <translation>Udekoruj warstwę jako wynik QuickOSM.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
-        <source>Layer</source>
-        <translation>Warstwa</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
-        <source>Output layer</source>
-        <translation>Warstwa wyjściowa</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="165" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
-        <source>© OpenStreetMap contributors</source>
-        <translation>Współtwórcy OpenStreetMap</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
-        <source>Build raw query</source>
-        <translation>Zbuduj surowe zapytanie</translation>
-    </message>
-    <message>
-        <location filename="../core/query_preparation.py" line="142" />
-        <location filename="../core/query_preparation.py" line="121" />
-        <source>Missing extent parameter.</source>
-        <translation>Brakuje parametru obszaru</translation>
-    </message>
-    <message>
-        <location filename="../core/query_preparation.py" line="168" />
-        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/query_preparation.py" line="226" />
-        <source>WKT detected for "geocodeCoords".</source>
-        <translation>Wykryte WKT dla "koordynatów geolokalizacji"</translation>
     </message>
     <message>
         <location filename="../core/query_factory.py" line="26" />
@@ -920,6 +633,28 @@
         <translation>Nie wybrano obiektu wynikowego. Proszę jakiś wybrać.</translation>
     </message>
     <message>
+        <location filename="../core/query_preparation.py" line="142" />
+        <location filename="../core/query_preparation.py" line="121" />
+        <source>Missing extent parameter.</source>
+        <translation>Brakuje parametru obszaru</translation>
+    </message>
+    <message>
+        <location filename="../core/query_preparation.py" line="168" />
+        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/query_preparation.py" line="226" />
+        <source>WKT detected for "geocodeCoords".</source>
+        <translation>Wykryte WKT dla "koordynatów geolokalizacji"</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
+        <location filename="../core/process.py" line="165" />
+        <source>© OpenStreetMap contributors</source>
+        <translation>Współtwórcy OpenStreetMap</translation>
+    </message>
+    <message>
         <location filename="../core/process.py" line="233" />
         <source>Prepare outputs</source>
         <translation>Przygotowanie wyniku</translation>
@@ -953,6 +688,271 @@
         <location filename="../core/parser/osm_parser.py" line="124" />
         <source>Parsing layer : {layer}</source>
         <translation>Przetwarzanie warstwy : {layer}</translation>
+    </message>
+    <message>
+        <location filename="../definitions/osm.py" line="88" />
+        <source>And</source>
+        <translation>I</translation>
+    </message>
+    <message>
+        <location filename="../definitions/osm.py" line="91" />
+        <source>Or</source>
+        <translation>LUB</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
+        <source>Fetch the OSM data that match the request.</source>
+        <translation>Pobierz dane OSM, które pasują do zapytania.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
+        <source>Output file</source>
+        <translation>Plik wyjściowy</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
+        <source>Path where the file will be download.</source>
+        <translation>Ścieżka do pobrania pliku. </translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
+        <source>Output points</source>
+        <translation>Punkty wyjściowe</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
+        <source>Output lines</source>
+        <translation>Linie wyjściowe</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
+        <source>Output multilinestrings</source>
+        <translation>Multilinie wyjściowe</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
+        <source>Output multipolygons</source>
+        <translation>Multipoligony wyjściowe</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
+        <source>Download OSM data from a raw query</source>
+        <translation>Pobierz dane OSM z surowego zapytania</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
+        <source>Download OSM data from a not spatial query</source>
+        <translation>Pobierz dane OSM z nieprzestrzennego zapytania</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
+        <source>Download OSM data from query in an area</source>
+        <translation>Pobierz dane OSM z zapytania w podanym miejscu</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
+        <source>Download OSM data from a query around an area</source>
+        <translation>Pobierz dane OSM z zapytania wokół podanego miejsca</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
+        <source>Download OSM data from a query in an extent</source>
+        <translation>Pobierz dane OSM z zapytania w zakresie przestrzennym</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="51" />
+        <source>Timeout</source>
+        <translation>Czas minął</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="54" />
+        <source>The timeout to use for the Overpass API.</source>
+        <translation>Limit czasowy braku aktywności dla Overpass API.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="60" />
+        <source>Overpass server</source>
+        <translation>Serwer Overpass</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="63" />
+        <source>The Overpass API server to use to build the encoded URL.</source>
+        <translation>Serwer Overpass API używany do budowy kodowanych URL.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="102" />
+        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
+        <translation>Zapytanie XML lub OQL do wysłania do Overpass API. Może zawierać kilka tokenów {{}} </translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="114" />
+        <source>Extent, if "{{bbox}}" in the query</source>
+        <translation>Zasięg, jeżeli "{{bbox}}" jest w zapytaniu</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="119" />
+        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
+        <translation>Jeżeli zapytanie ma token {{bbox}}, to rozszerzenie będzie użyte do wymiany.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="126" />
+        <source>Area (if {{geocodeArea}} in the query)</source>
+        <translation>Obszar (jeżeli {{geocodeArea}} w tym zapytaniu)</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="129" />
+        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
+        <translation>Jeśli zapytanie zawiera token {{geocodeArea}}, użyte zostanie to miejsce.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="160" />
+        <source>Key, default to all keys</source>
+        <translation>Klucz, domyślny dla wszystkich kluczy.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="162" />
+        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="172" />
+        <source>Value, default to all values</source>
+        <translation>Wartość, domyślna dla wszystkich wartości.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="174" />
+        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="185" />
+        <source>Operator types to combine multiple keys and values with</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="190" />
+        <source>The logical operators used to combine keys and values, if there are multiple.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="218" />
+        <source>Inside the area</source>
+        <translation>Wewnątrz obszaru</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="219" />
+        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="247" />
+        <source>Distance (meters)</source>
+        <translation>Odległość (metry)</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="249" />
+        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="279" />
+        <source>Extent</source>
+        <translation>Zasięg</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="280" />
+        <source>The extent as a rectangle to use when building the query.</source>
+        <translation>Zasięg jako prostokąt do użycia podczas budowania zapytania.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
+        <source>Advanced</source>
+        <translation>Zaawansowane</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
+        <source>Query as encoded URL</source>
+        <translation>Zapytanie jako zakodowany URL</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
+        <source>Raw query as OQL</source>
+        <translation>Surowe zapytanie jako OQL</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
+        <source>Build query by attribute only</source>
+        <translation>Generuj zapytanie tylko wg atrybutów</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
+        <source>Build query inside an area</source>
+        <translation>Zbuduj zapytanie w obszarze</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
+        <source>Build query around an area</source>
+        <translation>Generuj zapytanie wokół obszaru</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
+        <source>Build query inside an extent</source>
+        <translation>Zbuduj zapytanie w zasięgu</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
+        <source>Decorate a layer from OSM</source>
+        <translation>Udekoruj warstwę z OSM</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
+        <source>Decorate the layer as an QuickOSM output.</source>
+        <translation>Udekoruj warstwę jako wynik QuickOSM.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
+        <source>Layer</source>
+        <translation>Warstwa</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
+        <source>Output layer</source>
+        <translation>Warstwa wyjściowa</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
+        <source>Build raw query</source>
+        <translation>Zbuduj surowe zapytanie</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
+        <source>The extension can be a OSM or PBF file.</source>
+        <translation>Rozszerzenie może być plikiem OSM lub PBF</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
+        <source>OSM configuration</source>
+        <translation>Konfiguracja OSM</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
+        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
+        <source>Output other relations</source>
+        <translation>Wyjście innych relacji</translation>
     </message>
 </context><context>
     <name>BuildQueryBasedAlgorithm</name>

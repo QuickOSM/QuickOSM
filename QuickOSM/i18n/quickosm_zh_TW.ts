@@ -45,93 +45,105 @@
         <translation>我想閱讀版權文件</translation>
     </message>
     <message>
-        <location filename="../tools/custom_logging.py" line="57" />
-        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
-        <translation>由於機器的記憶體限制，外掛 {} 無法處理整個 log</translation>
+        <location filename="../ui/edit_preset.py" line="55" />
+        <source>Add a new query to the map preset</source>
+        <translation>新增檢索到地圖預置</translation>
     </message>
     <message>
-        <location filename="../definitions/osm.py" line="88" />
-        <source>And</source>
-        <translation>和</translation>
+        <location filename="../ui/edit_preset.py" line="60" />
+        <source>Remove the selected query from the map preset</source>
+        <translation>從地圖預置移除選取的檢索</translation>
     </message>
     <message>
-        <location filename="../definitions/osm.py" line="91" />
-        <source>Or</source>
-        <translation>或</translation>
+        <location filename="../ui/base_processing_panel.py" line="73" />
+        <location filename="../ui/edit_preset.py" line="79" />
+        <source>Save to temporary file</source>
+        <translation>儲存至暫時檔案</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="58" />
-        <location filename="../ui/quick_query_panel.py" line="79" />
-        <source>In</source>
-        <translation>位於</translation>
+        <location filename="../ui/edit_preset.py" line="115" />
+        <source>Rename</source>
+        <translation>重新命名</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="59" />
-        <location filename="../ui/quick_query_panel.py" line="80" />
-        <source>Around</source>
-        <translation>附近</translation>
+        <location filename="../ui/edit_preset.py" line="116" />
+        <source>Delete</source>
+        <translation>刪除</translation>
     </message>
     <message>
-        <location filename="../ui/query_panel.py" line="49" />
-        <location filename="../ui/map_preset_panel.py" line="60" />
-        <location filename="../ui/quick_query_panel.py" line="81" />
-        <source>Canvas Extent</source>
-        <translation>畫面範圍</translation>
+        <location filename="../ui/edit_preset.py" line="137" />
+        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
+        <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../ui/query_panel.py" line="50" />
-        <location filename="../ui/map_preset_panel.py" line="61" />
-        <location filename="../ui/quick_query_panel.py" line="82" />
-        <source>Layer Extent</source>
-        <translation>圖層範圍</translation>
+        <location filename="../ui/edit_preset.py" line="144" />
+        <source>The name of QML files must follow this convention</source>
+        <translation>QML 檔案的命名需要遵循下列規則</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="62" />
-        <location filename="../ui/quick_query_panel.py" line="83" />
-        <source>Not Spatial</source>
-        <translation>不是空間的</translation>
+        <location filename="../ui/edit_preset.py" line="147" />
+        <source>name of the preset</source>
+        <translation>預置的名稱</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="146" />
-        <source>Save query in a new preset</source>
-        <translation>在預置儲存檢索</translation>
+        <location filename="../ui/edit_preset.py" line="149" />
+        <source>name of the query</source>
+        <translation>檢索的名稱</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="151" />
-        <source>Save and add query to an existing preset</source>
-        <translation>儲存與新增檢索到既有的預置</translation>
+        <location filename="../ui/edit_preset.py" line="151" />
+        <source>geometry</source>
+        <translation>幾何圖形</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="202" />
-        <source>allKeys</source>
-        <translation>所有鍵</translation>
+        <location filename="../ui/edit_preset.py" line="154" />
+        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
+        <translation>這些參數會由 '_' 分隔，幾何圖形必須是其中一種值：</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="255" />
-        <source>Add in an existing preset</source>
-        <translation>新增到現有預置</translation>
+        <location filename="../ui/edit_preset.py" line="161" />
+        <source>For the current preset "{file_name}"</source>
+        <translation>對於當前預設組合 "{file_name}"</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="256" />
-        <source>Please select the preset in which the query will be added:</source>
-        <translation>請選擇檢索要新增到的預置：</translation>
+        <location filename="../ui/edit_preset.py" line="163" />
+        <source>and the current query "{query_name}"</source>
+        <translation>而目前的檢索 "{query_name}"</translation>
     </message>
     <message>
-        <location filename="../ui/map_preset_panel.py" line="192" />
-        <location filename="../ui/map_preset_panel.py" line="115" />
-        <location filename="../ui/quick_query_panel.py" line="328" />
-        <source>No description</source>
-        <translation>沒有描述</translation>
+        <location filename="../ui/edit_preset.py" line="165" />
+        <source>this is the list of filenames you can use</source>
+        <translation>這些是你可以使用的檔案名稱清單</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="339" />
-        <source>Run the query</source>
-        <translation>執行檢索</translation>
+        <location filename="../quick_osm_processing/build_input.py" line="100" />
+        <location filename="../core/utilities/query_saved.py" line="251" />
+        <location filename="../core/utilities/query_saved.py" line="229" />
+        <location filename="../core/utilities/query_saved.py" line="179" />
+        <location filename="../ui/edit_preset.py" line="303" />
+        <location filename="../ui/edit_preset.py" line="258" />
+        <source>Query</source>
+        <translation>檢索</translation>
     </message>
     <message>
-        <location filename="../ui/quick_query_panel.py" line="340" />
-        <source>Save this query in a new preset</source>
-        <translation>將這檢索儲存到新的預置</translation>
+        <location filename="../ui/edit_preset.py" line="283" />
+        <source>Confirm query deletion</source>
+        <translation>確定刪除檢索</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="284" />
+        <source>Are you sure you want to delete the query '{name}'?</source>
+        <translation>你確定是否要刪除檢索 '{name}'？</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>Rename the query</source>
+        <translation>重新命名檢索</translation>
+    </message>
+    <message>
+        <location filename="../ui/edit_preset.py" line="311" />
+        <source>New name:</source>
+        <translation>新的名稱：</translation>
     </message>
     <message>
         <location filename="../ui/base_overpass_panel.py" line="172" />
@@ -165,6 +177,45 @@
         <translation>成功執行檢索</translation>
     </message>
     <message>
+        <location filename="../ui/quick_query_panel.py" line="79" />
+        <location filename="../ui/map_preset_panel.py" line="58" />
+        <source>In</source>
+        <translation>位於</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="80" />
+        <location filename="../ui/map_preset_panel.py" line="59" />
+        <source>Around</source>
+        <translation>附近</translation>
+    </message>
+    <message>
+        <location filename="../ui/query_panel.py" line="49" />
+        <location filename="../ui/quick_query_panel.py" line="81" />
+        <location filename="../ui/map_preset_panel.py" line="60" />
+        <source>Canvas Extent</source>
+        <translation>畫面範圍</translation>
+    </message>
+    <message>
+        <location filename="../ui/query_panel.py" line="50" />
+        <location filename="../ui/quick_query_panel.py" line="82" />
+        <location filename="../ui/map_preset_panel.py" line="61" />
+        <source>Layer Extent</source>
+        <translation>圖層範圍</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="83" />
+        <location filename="../ui/map_preset_panel.py" line="62" />
+        <source>Not Spatial</source>
+        <translation>不是空間的</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="328" />
+        <location filename="../ui/map_preset_panel.py" line="192" />
+        <location filename="../ui/map_preset_panel.py" line="115" />
+        <source>No description</source>
+        <translation>沒有描述</translation>
+    </message>
+    <message>
         <location filename="../ui/map_preset_panel.py" line="203" />
         <source>Edit the preset</source>
         <translation>編輯預置</translation>
@@ -183,6 +234,37 @@
         <location filename="../ui/map_preset_panel.py" line="248" />
         <source>Are you sure you want to delete the preset '{name}'?</source>
         <translation>你確定要刪除預設組合'{name}'？</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_processing_panel.py" line="76" />
+        <source>Select a directory</source>
+        <translation>選擇目錄</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="119" />
+        <location filename="../ui/dialog.py" line="167" />
+        <source>Reload the query in a new file</source>
+        <translation>在新檔案重新載入檢索</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="244" />
+        <source>A critical error occurred, this is the traceback:</source>
+        <translation>發生嚴重錯誤了，這邊是回報資訊：</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="251" />
+        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="298" />
+        <source>Open log panel</source>
+        <translation>開啟 log 面板</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="302" />
+        <source>More details</source>
+        <translation>詳情</translation>
     </message>
     <message>
         <location filename="../ui/configuration_panel.py" line="52" />
@@ -255,413 +337,44 @@
         <translation>要截取的 OSM 值，如果留空，將會截取所有的值。</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="119" />
-        <location filename="../ui/dialog.py" line="167" />
-        <source>Reload the query in a new file</source>
-        <translation>在新檔案重新載入檢索</translation>
+        <location filename="../ui/quick_query_panel.py" line="146" />
+        <source>Save query in a new preset</source>
+        <translation>在預置儲存檢索</translation>
     </message>
     <message>
-        <location filename="../ui/dialog.py" line="244" />
-        <source>A critical error occurred, this is the traceback:</source>
-        <translation>發生嚴重錯誤了，這邊是回報資訊：</translation>
+        <location filename="../ui/quick_query_panel.py" line="151" />
+        <source>Save and add query to an existing preset</source>
+        <translation>儲存與新增檢索到既有的預置</translation>
     </message>
     <message>
-        <location filename="../ui/dialog.py" line="251" />
-        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
-        <translation type="unfinished" />
+        <location filename="../ui/quick_query_panel.py" line="202" />
+        <source>allKeys</source>
+        <translation>所有鍵</translation>
     </message>
     <message>
-        <location filename="../ui/dialog.py" line="298" />
-        <source>Open log panel</source>
-        <translation>開啟 log 面板</translation>
+        <location filename="../ui/quick_query_panel.py" line="255" />
+        <source>Add in an existing preset</source>
+        <translation>新增到現有預置</translation>
     </message>
     <message>
-        <location filename="../ui/dialog.py" line="302" />
-        <source>More details</source>
-        <translation>詳情</translation>
+        <location filename="../ui/quick_query_panel.py" line="256" />
+        <source>Please select the preset in which the query will be added:</source>
+        <translation>請選擇檢索要新增到的預置：</translation>
     </message>
     <message>
-        <location filename="../ui/edit_preset.py" line="55" />
-        <source>Add a new query to the map preset</source>
-        <translation>新增檢索到地圖預置</translation>
+        <location filename="../ui/quick_query_panel.py" line="339" />
+        <source>Run the query</source>
+        <translation>執行檢索</translation>
     </message>
     <message>
-        <location filename="../ui/edit_preset.py" line="60" />
-        <source>Remove the selected query from the map preset</source>
-        <translation>從地圖預置移除選取的檢索</translation>
+        <location filename="../ui/quick_query_panel.py" line="340" />
+        <source>Save this query in a new preset</source>
+        <translation>將這檢索儲存到新的預置</translation>
     </message>
     <message>
-        <location filename="../ui/base_processing_panel.py" line="73" />
-        <location filename="../ui/edit_preset.py" line="79" />
-        <source>Save to temporary file</source>
-        <translation>儲存至暫時檔案</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="115" />
-        <source>Rename</source>
-        <translation>重新命名</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="116" />
-        <source>Delete</source>
-        <translation>刪除</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="137" />
-        <source>You can associate predefined styles with layers. You need to add QML file(s) in this folder :</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="144" />
-        <source>The name of QML files must follow this convention</source>
-        <translation>QML 檔案的命名需要遵循下列規則</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="147" />
-        <source>name of the preset</source>
-        <translation>預置的名稱</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="149" />
-        <source>name of the query</source>
-        <translation>檢索的名稱</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="151" />
-        <source>geometry</source>
-        <translation>幾何圖形</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="154" />
-        <source>These parameters are separated by '_' and the geometry must be one these values :</source>
-        <translation>這些參數會由 '_' 分隔，幾何圖形必須是其中一種值：</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="161" />
-        <source>For the current preset "{file_name}"</source>
-        <translation>對於當前預設組合 "{file_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="163" />
-        <source>and the current query "{query_name}"</source>
-        <translation>而目前的檢索 "{query_name}"</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="165" />
-        <source>this is the list of filenames you can use</source>
-        <translation>這些是你可以使用的檔案名稱清單</translation>
-    </message>
-    <message>
-        <location filename="../core/utilities/query_saved.py" line="251" />
-        <location filename="../core/utilities/query_saved.py" line="229" />
-        <location filename="../core/utilities/query_saved.py" line="179" />
-        <location filename="../quick_osm_processing/build_input.py" line="100" />
-        <location filename="../ui/edit_preset.py" line="303" />
-        <location filename="../ui/edit_preset.py" line="258" />
-        <source>Query</source>
-        <translation>檢索</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="283" />
-        <source>Confirm query deletion</source>
-        <translation>確定刪除檢索</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="284" />
-        <source>Are you sure you want to delete the query '{name}'?</source>
-        <translation>你確定是否要刪除檢索 '{name}'？</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>Rename the query</source>
-        <translation>重新命名檢索</translation>
-    </message>
-    <message>
-        <location filename="../ui/edit_preset.py" line="311" />
-        <source>New name:</source>
-        <translation>新的名稱：</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_processing_panel.py" line="76" />
-        <source>Select a directory</source>
-        <translation>選擇目錄</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="51" />
-        <source>Timeout</source>
-        <translation>時間終止</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="54" />
-        <source>The timeout to use for the Overpass API.</source>
-        <translation>使用 Overpass API 的時間到。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="60" />
-        <source>Overpass server</source>
-        <translation>Overpass 伺服器</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="63" />
-        <source>The Overpass API server to use to build the encoded URL.</source>
-        <translation>Overpass API 伺服器會用來建構編碼的 URL。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="102" />
-        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
-        <translation>XML 或 OQG 檢索會被送到 Overpass API，也可以包含一些 {{}} tokens。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="114" />
-        <source>Extent, if "{{bbox}}" in the query</source>
-        <translation>如果 "{{bbox}}" 存在檢索當中時的範圍</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="119" />
-        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
-        <translation>如果檢索有 {{bbox}} token，此範圍將會用來取代。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="126" />
-        <source>Area (if {{geocodeArea}} in the query)</source>
-        <translation>區域 (如果檢索當中有 {{geocodeArea}})</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="129" />
-        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
-        <translation>如果檢索有 {{geocodeArea}} 令牌，就會用這個地方。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="160" />
-        <source>Key, default to all keys</source>
-        <translation>鍵，預設至所有鍵</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="162" />
-        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="172" />
-        <source>Value, default to all values</source>
-        <translation>值，預設至所有值</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="174" />
-        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="185" />
-        <source>Operator types to combine multiple keys and values with</source>
-        <translation>邏輯運算類型結合多個鍵與值</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="190" />
-        <source>The logical operators used to combine keys and values, if there are multiple.</source>
-        <translation>如果有多個，運用邏輯運算用在結合的鍵與值。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="218" />
-        <source>Inside the area</source>
-        <translation>這個區域內</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="219" />
-        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="247" />
-        <source>Distance (meters)</source>
-        <translation>距離 (公尺)</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="249" />
-        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="279" />
-        <source>Extent</source>
-        <translation>範圍</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="280" />
-        <source>The extent as a rectangle to use when building the query.</source>
-        <translation>作為構建檢索時使用的矩形範圍。 </translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
-        <source>Fetch the OSM data that match the request.</source>
-        <translation>截取 OSM 資料來匹對要求。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
-        <source>Output file</source>
-        <translation>輸出檔案</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
-        <source>Path where the file will be download.</source>
-        <translation>下載檔案的路徑。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
-        <source>Output points</source>
-        <translation>輸出節點</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
-        <source>Output lines</source>
-        <translation>輸出線段</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
-        <source>Output multilinestrings</source>
-        <translation>輸出多重線段</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
-        <source>Output multipolygons</source>
-        <translation>輸出多重多邊形</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
-        <source>Download OSM data from a raw query</source>
-        <translation>從原始檢索下載 OSM 資料</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
-        <source>Download OSM data from a not spatial query</source>
-        <translation>從非空間檢索下載 OSM 資料</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
-        <source>Download OSM data from query in an area</source>
-        <translation>從區域檢索下載 OSM 資料</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
-        <source>Download OSM data from a query around an area</source>
-        <translation>從附近區域檢索來下載 OSM 資料</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
-        <source>Download OSM data from a query in an extent</source>
-        <translation>從範圍內的檢索下載 OSM 資料</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
-        <source>Advanced</source>
-        <translation>進階</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
-        <source>Query as encoded URL</source>
-        <translation>以編碼過的網址來檢索</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
-        <source>Raw query as OQL</source>
-        <translation>以 OQL 的原始檢索方式進行</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
-        <source>Build query by attribute only</source>
-        <translation>只用性質來建構檢索</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
-        <source>Build query inside an area</source>
-        <translation>只在這一區域內建構檢索</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
-        <source>Build query around an area</source>
-        <translation>在這區域附近建構檢索</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
-        <source>Build query inside an extent</source>
-        <translation>在範圍內建構檢索</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
-        <source>The extension can be a OSM or PBF file.</source>
-        <translation>附檔名可以是 OSM 或是 PBF 檔案。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
-        <source>OSM configuration</source>
-        <translation>OSM 設定</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
-        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
-        <source>Output other relations</source>
-        <translation>輸出其他關係</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
-        <source>Decorate a layer from OSM</source>
-        <translation>從 OSM 裝飾圖層</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
-        <source>Decorate the layer as an QuickOSM output.</source>
-        <translation>將裝飾圖層輸出為 QuickOSM。</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
-        <source>Layer</source>
-        <translation>圖層</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
-        <source>Output layer</source>
-        <translation>輸出圖層</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="165" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
-        <source>© OpenStreetMap contributors</source>
-        <translation>© 開放街圖貢獻者</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
-        <source>Build raw query</source>
-        <translation>建構原始檢索</translation>
-    </message>
-    <message>
-        <location filename="../core/query_preparation.py" line="142" />
-        <location filename="../core/query_preparation.py" line="121" />
-        <source>Missing extent parameter.</source>
-        <translation>缺少範圍參數。</translation>
-    </message>
-    <message>
-        <location filename="../core/query_preparation.py" line="168" />
-        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/query_preparation.py" line="226" />
-        <source>WKT detected for "geocodeCoords".</source>
-        <translation>"geocodeCoords" 值之下偵測到 WKT。 </translation>
+        <location filename="../tools/custom_logging.py" line="57" />
+        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
+        <translation>由於機器的記憶體限制，外掛 {} 無法處理整個 log</translation>
     </message>
     <message>
         <location filename="../core/query_factory.py" line="26" />
@@ -920,6 +633,28 @@
         <translation>沒有選擇輸出，請選擇一個。</translation>
     </message>
     <message>
+        <location filename="../core/query_preparation.py" line="142" />
+        <location filename="../core/query_preparation.py" line="121" />
+        <source>Missing extent parameter.</source>
+        <translation>缺少範圍參數。</translation>
+    </message>
+    <message>
+        <location filename="../core/query_preparation.py" line="168" />
+        <source>The area was overlapping the WGS84 limits ±90 / ±180 degrees. The query has been restricted.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/query_preparation.py" line="226" />
+        <source>WKT detected for "geocodeCoords".</source>
+        <translation>"geocodeCoords" 值之下偵測到 WKT。 </translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
+        <location filename="../core/process.py" line="165" />
+        <source>© OpenStreetMap contributors</source>
+        <translation>© 開放街圖貢獻者</translation>
+    </message>
+    <message>
         <location filename="../core/process.py" line="233" />
         <source>Prepare outputs</source>
         <translation>準備輸出</translation>
@@ -953,6 +688,271 @@
         <location filename="../core/parser/osm_parser.py" line="124" />
         <source>Parsing layer : {layer}</source>
         <translation>解析圖層：{layer}</translation>
+    </message>
+    <message>
+        <location filename="../definitions/osm.py" line="88" />
+        <source>And</source>
+        <translation>和</translation>
+    </message>
+    <message>
+        <location filename="../definitions/osm.py" line="91" />
+        <source>Or</source>
+        <translation>或</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
+        <source>Fetch the OSM data that match the request.</source>
+        <translation>截取 OSM 資料來匹對要求。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
+        <source>Output file</source>
+        <translation>輸出檔案</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
+        <source>Path where the file will be download.</source>
+        <translation>下載檔案的路徑。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
+        <source>Output points</source>
+        <translation>輸出節點</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
+        <source>Output lines</source>
+        <translation>輸出線段</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
+        <source>Output multilinestrings</source>
+        <translation>輸出多重線段</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
+        <source>Output multipolygons</source>
+        <translation>輸出多重多邊形</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
+        <source>Download OSM data from a raw query</source>
+        <translation>從原始檢索下載 OSM 資料</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
+        <source>Download OSM data from a not spatial query</source>
+        <translation>從非空間檢索下載 OSM 資料</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
+        <source>Download OSM data from query in an area</source>
+        <translation>從區域檢索下載 OSM 資料</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
+        <source>Download OSM data from a query around an area</source>
+        <translation>從附近區域檢索來下載 OSM 資料</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
+        <source>Download OSM data from a query in an extent</source>
+        <translation>從範圍內的檢索下載 OSM 資料</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="51" />
+        <source>Timeout</source>
+        <translation>時間終止</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="54" />
+        <source>The timeout to use for the Overpass API.</source>
+        <translation>使用 Overpass API 的時間到。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="60" />
+        <source>Overpass server</source>
+        <translation>Overpass 伺服器</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="63" />
+        <source>The Overpass API server to use to build the encoded URL.</source>
+        <translation>Overpass API 伺服器會用來建構編碼的 URL。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="102" />
+        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
+        <translation>XML 或 OQG 檢索會被送到 Overpass API，也可以包含一些 {{}} tokens。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="114" />
+        <source>Extent, if "{{bbox}}" in the query</source>
+        <translation>如果 "{{bbox}}" 存在檢索當中時的範圍</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="119" />
+        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
+        <translation>如果檢索有 {{bbox}} token，此範圍將會用來取代。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="126" />
+        <source>Area (if {{geocodeArea}} in the query)</source>
+        <translation>區域 (如果檢索當中有 {{geocodeArea}})</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="129" />
+        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
+        <translation>如果檢索有 {{geocodeArea}} 令牌，就會用這個地方。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="160" />
+        <source>Key, default to all keys</source>
+        <translation>鍵，預設至所有鍵</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="162" />
+        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="172" />
+        <source>Value, default to all values</source>
+        <translation>值，預設至所有值</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="174" />
+        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="185" />
+        <source>Operator types to combine multiple keys and values with</source>
+        <translation>邏輯運算類型結合多個鍵與值</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="190" />
+        <source>The logical operators used to combine keys and values, if there are multiple.</source>
+        <translation>如果有多個，運用邏輯運算用在結合的鍵與值。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="218" />
+        <source>Inside the area</source>
+        <translation>這個區域內</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="219" />
+        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="247" />
+        <source>Distance (meters)</source>
+        <translation>距離 (公尺)</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="249" />
+        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="279" />
+        <source>Extent</source>
+        <translation>範圍</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="280" />
+        <source>The extent as a rectangle to use when building the query.</source>
+        <translation>作為構建檢索時使用的矩形範圍。 </translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
+        <source>Advanced</source>
+        <translation>進階</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
+        <source>Query as encoded URL</source>
+        <translation>以編碼過的網址來檢索</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
+        <source>Raw query as OQL</source>
+        <translation>以 OQL 的原始檢索方式進行</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
+        <source>Build query by attribute only</source>
+        <translation>只用性質來建構檢索</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
+        <source>Build query inside an area</source>
+        <translation>只在這一區域內建構檢索</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
+        <source>Build query around an area</source>
+        <translation>在這區域附近建構檢索</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
+        <source>Build query inside an extent</source>
+        <translation>在範圍內建構檢索</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
+        <source>Decorate a layer from OSM</source>
+        <translation>從 OSM 裝飾圖層</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
+        <source>Decorate the layer as an QuickOSM output.</source>
+        <translation>將裝飾圖層輸出為 QuickOSM。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
+        <source>Layer</source>
+        <translation>圖層</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
+        <source>Output layer</source>
+        <translation>輸出圖層</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
+        <source>Build raw query</source>
+        <translation>建構原始檢索</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
+        <source>The extension can be a OSM or PBF file.</source>
+        <translation>附檔名可以是 OSM 或是 PBF 檔案。</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
+        <source>OSM configuration</source>
+        <translation>OSM 設定</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
+        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
+        <source>Output other relations</source>
+        <translation>輸出其他關係</translation>
     </message>
 </context><context>
     <name>BuildQueryBasedAlgorithm</name>
