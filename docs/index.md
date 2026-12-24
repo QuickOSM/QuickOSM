@@ -19,6 +19,8 @@ QuickOSM allows you to work quickly with OSM data in QGIS thanks to
 * Build some models with [QGIS Processing](user-guide/processing.md)
 * [Launch a map preset or create our own ones](./user-guide/map-preset.md)
 
+![](./media/theme.png)
+
 There are some useful tips, like automatic colours on lines (if the tag is present),
 or some actions (right-click in the attribute table) for each entity (edit in JOSM for instance).
 

@@ -77,12 +77,19 @@ jobs:
   test-qgis:
     name: QGIS Desktop ${{ matrix.qgis-version }}
     runs-on: ubuntu-latest
+    # The QGIS development version (master) must not block the CI, it only warns early about regressions.
+    continue-on-error: ${{ matrix.experimental }}
     strategy:
       fail-fast: false
       matrix:
         # Docker image tags of qgis/qgis
         # https://hub.docker.com/r/qgis/qgis/tags
         qgis-version: ['3.44', '4.4']
+        experimental: [false]
+        include:
+          # Same image as the "nightly" tag
+          - qgis-version: 'latest'
+            experimental: true
     env:
       QGIS_VERSION: ${{ matrix.qgis-version }}
     steps:
