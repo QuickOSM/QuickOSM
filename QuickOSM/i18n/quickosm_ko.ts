@@ -45,6 +45,403 @@
         <translation>저작권을 읽고 싶어요</translation>
     </message>
     <message>
+        <location filename="../definitions/osm.py" line="88" />
+        <source>And</source>
+        <translation>그리고</translation>
+    </message>
+    <message>
+        <location filename="../definitions/osm.py" line="91" />
+        <source>Or</source>
+        <translation>또는</translation>
+    </message>
+    <message>
+        <location filename="../tools/custom_logging.py" line="57" />
+        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="51" />
+        <source>Timeout</source>
+        <translation>시간 초과</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="54" />
+        <source>The timeout to use for the Overpass API.</source>
+        <translation>Overpass API에 사용할 시간 초과입니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="60" />
+        <source>Overpass server</source>
+        <translation>Overpass 서버</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="63" />
+        <source>The Overpass API server to use to build the encoded URL.</source>
+        <translation>인코딩된 URL을 빌드하는 데 사용할 Overpass API 서버입니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/utilities/query_saved.py" line="251" />
+        <location filename="../core/utilities/query_saved.py" line="229" />
+        <location filename="../core/utilities/query_saved.py" line="179" />
+        <location filename="../ui/edit_preset.py" line="303" />
+        <location filename="../ui/edit_preset.py" line="258" />
+        <location filename="../quick_osm_processing/build_input.py" line="100" />
+        <source>Query</source>
+        <translation>쿼리</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="102" />
+        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
+        <translation>Overpass API에 보낼 XML 또는 OQL 쿼리입니다. 일부 {{}} 토큰을 포함할 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="114" />
+        <source>Extent, if "{{bbox}}" in the query</source>
+        <translation>쿼리에 "{{bbox}}"가 있는 경우 범위</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="119" />
+        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
+        <translation>쿼리에 {{bbox}} 토큰이 있으면 이 범위가 교체에 사용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="126" />
+        <source>Area (if {{geocodeArea}} in the query)</source>
+        <translation>영역({{geocode Area}}이 쿼리에 있음)</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="129" />
+        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
+        <translation>쿼리에 {{geocodeArea}} 토큰이 있으면 이 장소가 사용됩니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="160" />
+        <source>Key, default to all keys</source>
+        <translation>키, 모든 키로 기본 설정</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="162" />
+        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="172" />
+        <source>Value, default to all values</source>
+        <translation>값, 모든 값의 기본값</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="174" />
+        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="185" />
+        <source>Operator types to combine multiple keys and values with</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="190" />
+        <source>The logical operators used to combine keys and values, if there are multiple.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="218" />
+        <source>Inside the area</source>
+        <translation>지역 내부</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="219" />
+        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="247" />
+        <source>Distance (meters)</source>
+        <translation>거리(미터)</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="249" />
+        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="279" />
+        <source>Extent</source>
+        <translation>범위</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="280" />
+        <source>The extent as a rectangle to use when building the query.</source>
+        <translation>쿼리를 작성할 때 사용할 사각형으로 범위입니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
+        <source>Fetch the OSM data that match the request.</source>
+        <translation>요청과 일치하는 OSM 데이터를 가져옵니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
+        <source>Output file</source>
+        <translation>출력 파일</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
+        <source>Path where the file will be download.</source>
+        <translation>파일을 다운로드할 경로입니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
+        <source>Output points</source>
+        <translation>출력 포인트</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
+        <source>Output lines</source>
+        <translation>출력 라인</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
+        <source>Output multilinestrings</source>
+        <translation>출력 multilinestrings</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
+        <source>Output multipolygons</source>
+        <translation>출력 multipolygons</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
+        <source>Download OSM data from a raw query</source>
+        <translation>원시 쿼리에서 OSM 데이터 다운로드</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
+        <source>Download OSM data from a not spatial query</source>
+        <translation>비공간 쿼리에서 OSM 데이터 다운로드</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
+        <source>Download OSM data from query in an area</source>
+        <translation>지역의 쿼리에서 OSM 데이터 다운로드</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
+        <source>Download OSM data from a query around an area</source>
+        <translation>지역 주변 쿼리에서 OSM 데이터 다운로드</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
+        <source>Download OSM data from a query in an extent</source>
+        <translation>범위에서 쿼리에서 OSM 데이터 다운로드</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
+        <source>Decorate a layer from OSM</source>
+        <translation>OSM에서 레이어 꾸미기</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
+        <source>Advanced</source>
+        <translation>고급</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
+        <source>Decorate the layer as an QuickOSM output.</source>
+        <translation>레이어를 QuickOSM 출력으로 꾸미기</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
+        <source>Layer</source>
+        <translation>레이어</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
+        <source>Output layer</source>
+        <translation>출력 레이어</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="165" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
+        <source>© OpenStreetMap contributors</source>
+        <translation>© OpenStreetMap 기고자</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
+        <source>Query as encoded URL</source>
+        <translation>인코딩된 URL로 쿼리</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
+        <source>Raw query as OQL</source>
+        <translation>OQL로 원시 쿼리</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
+        <source>Build query by attribute only</source>
+        <translation>속성으로만 쿼리 작성</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
+        <source>Build query inside an area</source>
+        <translation>지역 내에서 쿼리 작성</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
+        <source>Build query around an area</source>
+        <translation>지역 주변에 쿼리 작성</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
+        <source>Build query inside an extent</source>
+        <translation>범위내부에 쿼리 작성</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
+        <source>The extension can be a OSM or PBF file.</source>
+        <translation>확장자는 OSM 또는 PBF 파일일 수 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
+        <source>OSM configuration</source>
+        <translation>OSM 구성</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
+        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
+        <source>Output other relations</source>
+        <translation>출력 다른 관계</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
+        <source>Build raw query</source>
+        <translation>원시 쿼리 작성</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="51" />
+        <source>Select an OSM/PBF file</source>
+        <translation>OSM/PBF 파일 선택</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="57" />
+        <source>Select OSM conf file</source>
+        <translation>OSM 구성 파일 선택</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="222" />
+        <location filename="../ui/osm_file_panel.py" line="210" />
+        <source>Successful query</source>
+        <translation>성공적인 쿼리</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="81" />
+        <location filename="../ui/map_preset_panel.py" line="60" />
+        <location filename="../ui/query_panel.py" line="49" />
+        <source>Canvas Extent</source>
+        <translation>캔버스 범위</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="82" />
+        <location filename="../ui/map_preset_panel.py" line="61" />
+        <location filename="../ui/query_panel.py" line="50" />
+        <source>Layer Extent</source>
+        <translation>레이어 범위</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="119" />
+        <location filename="../ui/dialog.py" line="167" />
+        <source>Reload the query in a new file</source>
+        <translation>새 파일에서 쿼리 다시 로드</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="244" />
+        <source>A critical error occurred, this is the traceback:</source>
+        <translation>치명적인 오류가 발생했습니다. 이것은 역추적입니다:</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="251" />
+        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="298" />
+        <source>Open log panel</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="302" />
+        <source>More details</source>
+        <translation>자세한 내용은</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="45" />
+        <source>Query on all keys</source>
+        <translation>모든 키에 대한 쿼리</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="46" />
+        <source>Query on all values</source>
+        <translation>모든 값에 대한 쿼리</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="94" />
+        <source>Not mandatory. Ex: bakery</source>
+        <translation>의무가 아닌. 예: 빵집</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="128" />
+        <source>Add a line below.</source>
+        <translation>아래에 한 줄을 추가합니다.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="132" />
+        <source>Remove the line.</source>
+        <translation>줄을 제거합니다.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="143" />
+        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="160" />
+        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
+        <translation>가져올 OSM 키입니다. 비어 있으면 모든 키를 가져옵니다.</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="181" />
+        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
+        <translation>가져올 OSM 값입니다. 비어 있으면 모든 값을 가져옵니다.</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="172" />
+        <source>Successful query, {} layer(s) has been loaded.</source>
+        <translation>성공적인 쿼리, {} 레이어가 로드되었습니다</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="176" />
+        <source>No result</source>
+        <translation>결과가 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="178" />
+        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
         <location filename="../ui/edit_preset.py" line="55" />
         <source>Add a new query to the map preset</source>
         <translation type="unfinished" />
@@ -116,16 +513,6 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../quick_osm_processing/build_input.py" line="100" />
-        <location filename="../core/utilities/query_saved.py" line="251" />
-        <location filename="../core/utilities/query_saved.py" line="229" />
-        <location filename="../core/utilities/query_saved.py" line="179" />
-        <location filename="../ui/edit_preset.py" line="303" />
-        <location filename="../ui/edit_preset.py" line="258" />
-        <source>Query</source>
-        <translation>쿼리</translation>
-    </message>
-    <message>
         <location filename="../ui/edit_preset.py" line="283" />
         <source>Confirm query deletion</source>
         <translation>쿼리 삭제 확인</translation>
@@ -146,37 +533,6 @@
         <translation>새 이름:</translation>
     </message>
     <message>
-        <location filename="../ui/base_overpass_panel.py" line="172" />
-        <source>Successful query, {} layer(s) has been loaded.</source>
-        <translation>성공적인 쿼리, {} 레이어가 로드되었습니다</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="176" />
-        <source>No result</source>
-        <translation>결과가 없습니다</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="178" />
-        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="51" />
-        <source>Select an OSM/PBF file</source>
-        <translation>OSM/PBF 파일 선택</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="57" />
-        <source>Select OSM conf file</source>
-        <translation>OSM 구성 파일 선택</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="222" />
-        <location filename="../ui/osm_file_panel.py" line="210" />
-        <source>Successful query</source>
-        <translation>성공적인 쿼리</translation>
-    </message>
-    <message>
         <location filename="../ui/quick_query_panel.py" line="79" />
         <location filename="../ui/map_preset_panel.py" line="58" />
         <source>In</source>
@@ -187,20 +543,6 @@
         <location filename="../ui/map_preset_panel.py" line="59" />
         <source>Around</source>
         <translation>주변</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="49" />
-        <location filename="../ui/quick_query_panel.py" line="81" />
-        <location filename="../ui/map_preset_panel.py" line="60" />
-        <source>Canvas Extent</source>
-        <translation>캔버스 범위</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="50" />
-        <location filename="../ui/quick_query_panel.py" line="82" />
-        <location filename="../ui/map_preset_panel.py" line="61" />
-        <source>Layer Extent</source>
-        <translation>레이어 범위</translation>
     </message>
     <message>
         <location filename="../ui/quick_query_panel.py" line="83" />
@@ -236,37 +578,6 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../ui/base_processing_panel.py" line="76" />
-        <source>Select a directory</source>
-        <translation>디렉토리 선택</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="119" />
-        <location filename="../ui/dialog.py" line="167" />
-        <source>Reload the query in a new file</source>
-        <translation>새 파일에서 쿼리 다시 로드</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="244" />
-        <source>A critical error occurred, this is the traceback:</source>
-        <translation>치명적인 오류가 발생했습니다. 이것은 역추적입니다:</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="251" />
-        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="298" />
-        <source>Open log panel</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="302" />
-        <source>More details</source>
-        <translation>자세한 내용은</translation>
-    </message>
-    <message>
         <location filename="../ui/configuration_panel.py" line="52" />
         <source>Add a new server in the list</source>
         <translation type="unfinished" />
@@ -295,46 +606,6 @@
         <location filename="../ui/configuration_panel.py" line="182" />
         <source>Please select a server from the list.</source>
         <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="45" />
-        <source>Query on all keys</source>
-        <translation>모든 키에 대한 쿼리</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="46" />
-        <source>Query on all values</source>
-        <translation>모든 값에 대한 쿼리</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="94" />
-        <source>Not mandatory. Ex: bakery</source>
-        <translation>의무가 아닌. 예: 빵집</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="128" />
-        <source>Add a line below.</source>
-        <translation>아래에 한 줄을 추가합니다.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="132" />
-        <source>Remove the line.</source>
-        <translation>줄을 제거합니다.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="143" />
-        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="160" />
-        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
-        <translation>가져올 OSM 키입니다. 비어 있으면 모든 키를 가져옵니다.</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="181" />
-        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
-        <translation>가져올 OSM 값입니다. 비어 있으면 모든 값을 가져옵니다.</translation>
     </message>
     <message>
         <location filename="../ui/quick_query_panel.py" line="146" />
@@ -372,9 +643,149 @@
         <translation>이 쿼리를 새 사전 설정에 저장</translation>
     </message>
     <message>
-        <location filename="../tools/custom_logging.py" line="57" />
-        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
+        <location filename="../ui/base_processing_panel.py" line="76" />
+        <source>Select a directory</source>
+        <translation>디렉토리 선택</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="36" />
+        <source>OpenStreetMap Browser</source>
+        <translation>OpenStreetMap 브라우저</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="62" />
+        <source>User default editor</source>
+        <translation>사용자 기본 편집기</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="104" />
+        <source>Sketchline</source>
+        <translation>스케치라인</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="155" />
+        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
+        <translation>죄송합니다. 이 항목에 대한 '{fieldname}' 필드가 비어 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="192" />
+        <source>The JOSM remote seems to be disabled.</source>
+        <translation>JOSM원격이 비활성화된 것 같습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="218" />
+        <source>Sorry, this field is empty for this entity.</source>
+        <translation>죄송합니다. 이 항목에 대해 이 필드가 비어 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="233" />
+        <source>Prepare outputs</source>
+        <translation>출력 준비</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="238" />
+        <source>Downloading data from Overpass {server_name}</source>
+        <translation>Overpass {server_name}에서 데이터 다운로드 중</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="46" />
+        <source>Bad request OverpassAPI.</source>
+        <translation>잘못된 요청 Overpass API입니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="58" />
+        <source>OverpassAPI timeout, try again later or a smaller query.</source>
+        <translation>Overpass API 시간이 초과되었습니다. 나중에 다시 시도하거나 더 작은 쿼리를 시도하세요.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="67" />
+        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
+        <translation>Overpass API가 너무 많은 요청을 받았습니다. 나중에 다시 시도하거나 더 작은 쿼리를 시도하세요.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="77" />
+        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
+        <translation>Overpass API에 메모리가 부족합니다. 다른 쿼리를 시도하거나 더 작은 영역을 시도하십시오.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="78" />
+        <source>The server would need more or less {number} {unit} of RAM.</source>
+        <translation>서버에는 {number} {unit} 정도의 RAM이 필요합니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="88" />
+        <source>Overpass error: {message}</source>
+        <translation>Overpass API 오류: {message}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="109" />
+        <source>Error while building the query</source>
+        <translation>쿼리를 작성하는 동안 오류가 발생했습니다</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="119" />
+        <source>The query is not supported by the plugin because of : {key}</source>
+        <translation>{key} 때문에 플러그인에서 쿼리를 지원하지 않습니다</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="137" />
+        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
+        <translation>Nominatim은 "{place_name}"이라는 지역에 대한 데이터를 찾지 못했습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="152" />
+        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
+        <translation>"{place_name}"이라는 OSM {osm_type}에 대해 명명된 영역을 찾을 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="156" />
+        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
         <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="172" />
+        <source>The file does not exist.</source>
+        <translation>파일이 존재하지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="183" />
+        <source>The output directory does not exist.</source>
+        <translation>출력 디렉토리가 존재하지 않습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="192" />
+        <source>The output file already exist, set a prefix.</source>
+        <translation>출력 파일이 이미 존재합니다. 접두사를 설정하십시오.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="205" />
+        <source>The layer combobox is empty.</source>
+        <translation>레이어 콤보 상자가 비어 있습니다.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="214" />
+        <source>A parameter is missing :</source>
+        <translation>매개변수가 누락되었습니다: </translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="224" />
+        <source>None of the preset is selected. You can't run nothing.</source>
+        <translation>사전 설정이 선택되지 않았습니다. 아무것도 실행할 수 없습니다</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="232" />
+        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="245" />
+        <source>No OSM objects selected. Please select one.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="254" />
+        <source>No outputs selected. Please select one.</source>
+        <translation>선택된 출력이 없습니다. 하나를 골라주세요.</translation>
     </message>
     <message>
         <location filename="../core/query_factory.py" line="26" />
@@ -503,136 +914,6 @@
         <translation>캔버스 또는 레이어 범위</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="36" />
-        <source>OpenStreetMap Browser</source>
-        <translation>OpenStreetMap 브라우저</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="62" />
-        <source>User default editor</source>
-        <translation>사용자 기본 편집기</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="104" />
-        <source>Sketchline</source>
-        <translation>스케치라인</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="155" />
-        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
-        <translation>죄송합니다. 이 항목에 대한 '{fieldname}' 필드가 비어 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="192" />
-        <source>The JOSM remote seems to be disabled.</source>
-        <translation>JOSM원격이 비활성화된 것 같습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="218" />
-        <source>Sorry, this field is empty for this entity.</source>
-        <translation>죄송합니다. 이 항목에 대해 이 필드가 비어 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="46" />
-        <source>Bad request OverpassAPI.</source>
-        <translation>잘못된 요청 Overpass API입니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="58" />
-        <source>OverpassAPI timeout, try again later or a smaller query.</source>
-        <translation>Overpass API 시간이 초과되었습니다. 나중에 다시 시도하거나 더 작은 쿼리를 시도하세요.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="67" />
-        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
-        <translation>Overpass API가 너무 많은 요청을 받았습니다. 나중에 다시 시도하거나 더 작은 쿼리를 시도하세요.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="77" />
-        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
-        <translation>Overpass API에 메모리가 부족합니다. 다른 쿼리를 시도하거나 더 작은 영역을 시도하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="78" />
-        <source>The server would need more or less {number} {unit} of RAM.</source>
-        <translation>서버에는 {number} {unit} 정도의 RAM이 필요합니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="88" />
-        <source>Overpass error: {message}</source>
-        <translation>Overpass API 오류: {message}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="109" />
-        <source>Error while building the query</source>
-        <translation>쿼리를 작성하는 동안 오류가 발생했습니다</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="119" />
-        <source>The query is not supported by the plugin because of : {key}</source>
-        <translation>{key} 때문에 플러그인에서 쿼리를 지원하지 않습니다</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="137" />
-        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
-        <translation>Nominatim은 "{place_name}"이라는 지역에 대한 데이터를 찾지 못했습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="152" />
-        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
-        <translation>"{place_name}"이라는 OSM {osm_type}에 대해 명명된 영역을 찾을 수 없습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="156" />
-        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="172" />
-        <source>The file does not exist.</source>
-        <translation>파일이 존재하지 않습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="183" />
-        <source>The output directory does not exist.</source>
-        <translation>출력 디렉토리가 존재하지 않습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="192" />
-        <source>The output file already exist, set a prefix.</source>
-        <translation>출력 파일이 이미 존재합니다. 접두사를 설정하십시오.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="205" />
-        <source>The layer combobox is empty.</source>
-        <translation>레이어 콤보 상자가 비어 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="214" />
-        <source>A parameter is missing :</source>
-        <translation>매개변수가 누락되었습니다: </translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="224" />
-        <source>None of the preset is selected. You can't run nothing.</source>
-        <translation>사전 설정이 선택되지 않았습니다. 아무것도 실행할 수 없습니다</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="232" />
-        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="245" />
-        <source>No OSM objects selected. Please select one.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="254" />
-        <source>No outputs selected. Please select one.</source>
-        <translation>선택된 출력이 없습니다. 하나를 골라주세요.</translation>
-    </message>
-    <message>
         <location filename="../core/query_preparation.py" line="142" />
         <location filename="../core/query_preparation.py" line="121" />
         <source>Missing extent parameter.</source>
@@ -647,22 +928,6 @@
         <location filename="../core/query_preparation.py" line="226" />
         <source>WKT detected for "geocodeCoords".</source>
         <translation>"geocodeCoords"에 대해 WKT가 감지되었습니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
-        <location filename="../core/process.py" line="165" />
-        <source>© OpenStreetMap contributors</source>
-        <translation>© OpenStreetMap 기고자</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="233" />
-        <source>Prepare outputs</source>
-        <translation>출력 준비</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="238" />
-        <source>Downloading data from Overpass {server_name}</source>
-        <translation>Overpass {server_name}에서 데이터 다운로드 중</translation>
     </message>
     <message>
         <location filename="../core/utilities/tools.py" line="92" />
@@ -688,271 +953,6 @@
         <location filename="../core/parser/osm_parser.py" line="124" />
         <source>Parsing layer : {layer}</source>
         <translation>파싱 레이어 : {layer}</translation>
-    </message>
-    <message>
-        <location filename="../definitions/osm.py" line="88" />
-        <source>And</source>
-        <translation>그리고</translation>
-    </message>
-    <message>
-        <location filename="../definitions/osm.py" line="91" />
-        <source>Or</source>
-        <translation>또는</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
-        <source>Fetch the OSM data that match the request.</source>
-        <translation>요청과 일치하는 OSM 데이터를 가져옵니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
-        <source>Output file</source>
-        <translation>출력 파일</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
-        <source>Path where the file will be download.</source>
-        <translation>파일을 다운로드할 경로입니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
-        <source>Output points</source>
-        <translation>출력 포인트</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
-        <source>Output lines</source>
-        <translation>출력 라인</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
-        <source>Output multilinestrings</source>
-        <translation>출력 multilinestrings</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
-        <source>Output multipolygons</source>
-        <translation>출력 multipolygons</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
-        <source>Download OSM data from a raw query</source>
-        <translation>원시 쿼리에서 OSM 데이터 다운로드</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
-        <source>Download OSM data from a not spatial query</source>
-        <translation>비공간 쿼리에서 OSM 데이터 다운로드</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
-        <source>Download OSM data from query in an area</source>
-        <translation>지역의 쿼리에서 OSM 데이터 다운로드</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
-        <source>Download OSM data from a query around an area</source>
-        <translation>지역 주변 쿼리에서 OSM 데이터 다운로드</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
-        <source>Download OSM data from a query in an extent</source>
-        <translation>범위에서 쿼리에서 OSM 데이터 다운로드</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="51" />
-        <source>Timeout</source>
-        <translation>시간 초과</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="54" />
-        <source>The timeout to use for the Overpass API.</source>
-        <translation>Overpass API에 사용할 시간 초과입니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="60" />
-        <source>Overpass server</source>
-        <translation>Overpass 서버</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="63" />
-        <source>The Overpass API server to use to build the encoded URL.</source>
-        <translation>인코딩된 URL을 빌드하는 데 사용할 Overpass API 서버입니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="102" />
-        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
-        <translation>Overpass API에 보낼 XML 또는 OQL 쿼리입니다. 일부 {{}} 토큰을 포함할 수 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="114" />
-        <source>Extent, if "{{bbox}}" in the query</source>
-        <translation>쿼리에 "{{bbox}}"가 있는 경우 범위</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="119" />
-        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
-        <translation>쿼리에 {{bbox}} 토큰이 있으면 이 범위가 교체에 사용됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="126" />
-        <source>Area (if {{geocodeArea}} in the query)</source>
-        <translation>영역({{geocode Area}}이 쿼리에 있음)</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="129" />
-        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
-        <translation>쿼리에 {{geocodeArea}} 토큰이 있으면 이 장소가 사용됩니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="160" />
-        <source>Key, default to all keys</source>
-        <translation>키, 모든 키로 기본 설정</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="162" />
-        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="172" />
-        <source>Value, default to all values</source>
-        <translation>값, 모든 값의 기본값</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="174" />
-        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="185" />
-        <source>Operator types to combine multiple keys and values with</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="190" />
-        <source>The logical operators used to combine keys and values, if there are multiple.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="218" />
-        <source>Inside the area</source>
-        <translation>지역 내부</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="219" />
-        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="247" />
-        <source>Distance (meters)</source>
-        <translation>거리(미터)</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="249" />
-        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="279" />
-        <source>Extent</source>
-        <translation>범위</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="280" />
-        <source>The extent as a rectangle to use when building the query.</source>
-        <translation>쿼리를 작성할 때 사용할 사각형으로 범위입니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
-        <source>Advanced</source>
-        <translation>고급</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
-        <source>Query as encoded URL</source>
-        <translation>인코딩된 URL로 쿼리</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
-        <source>Raw query as OQL</source>
-        <translation>OQL로 원시 쿼리</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
-        <source>Build query by attribute only</source>
-        <translation>속성으로만 쿼리 작성</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
-        <source>Build query inside an area</source>
-        <translation>지역 내에서 쿼리 작성</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
-        <source>Build query around an area</source>
-        <translation>지역 주변에 쿼리 작성</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
-        <source>Build query inside an extent</source>
-        <translation>범위내부에 쿼리 작성</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
-        <source>Decorate a layer from OSM</source>
-        <translation>OSM에서 레이어 꾸미기</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
-        <source>Decorate the layer as an QuickOSM output.</source>
-        <translation>레이어를 QuickOSM 출력으로 꾸미기</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
-        <source>Layer</source>
-        <translation>레이어</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
-        <source>Output layer</source>
-        <translation>출력 레이어</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
-        <source>Build raw query</source>
-        <translation>원시 쿼리 작성</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
-        <source>The extension can be a OSM or PBF file.</source>
-        <translation>확장자는 OSM 또는 PBF 파일일 수 있습니다.</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
-        <source>OSM configuration</source>
-        <translation>OSM 구성</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
-        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
-        <source>Output other relations</source>
-        <translation>출력 다른 관계</translation>
     </message>
 </context><context>
     <name>BuildQueryBasedAlgorithm</name>

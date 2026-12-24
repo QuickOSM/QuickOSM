@@ -45,6 +45,403 @@
         <translation type="unfinished" />
     </message>
     <message>
+        <location filename="../definitions/osm.py" line="88" />
+        <source>And</source>
+        <translation>И</translation>
+    </message>
+    <message>
+        <location filename="../definitions/osm.py" line="91" />
+        <source>Or</source>
+        <translation>Или</translation>
+    </message>
+    <message>
+        <location filename="../tools/custom_logging.py" line="57" />
+        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="51" />
+        <source>Timeout</source>
+        <translation>Время на запрос</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="54" />
+        <source>The timeout to use for the Overpass API.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="60" />
+        <source>Overpass server</source>
+        <translation>Сервер Overpass</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="63" />
+        <source>The Overpass API server to use to build the encoded URL.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/utilities/query_saved.py" line="251" />
+        <location filename="../core/utilities/query_saved.py" line="229" />
+        <location filename="../core/utilities/query_saved.py" line="179" />
+        <location filename="../ui/edit_preset.py" line="303" />
+        <location filename="../ui/edit_preset.py" line="258" />
+        <location filename="../quick_osm_processing/build_input.py" line="100" />
+        <source>Query</source>
+        <translation>Запрос</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="102" />
+        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="114" />
+        <source>Extent, if "{{bbox}}" in the query</source>
+        <translation>Покрывать, если "{{bbox}}" в запросе</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="119" />
+        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="126" />
+        <source>Area (if {{geocodeArea}} in the query)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="129" />
+        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="160" />
+        <source>Key, default to all keys</source>
+        <translation>Ключ по умолчанию для всех ключей</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="162" />
+        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="172" />
+        <source>Value, default to all values</source>
+        <translation>Значение по умолчанию для всех значений</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="174" />
+        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="185" />
+        <source>Operator types to combine multiple keys and values with</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="190" />
+        <source>The logical operators used to combine keys and values, if there are multiple.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="218" />
+        <source>Inside the area</source>
+        <translation>Внутри зоны</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="219" />
+        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="247" />
+        <source>Distance (meters)</source>
+        <translation>Расстояние (в метрах)</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="249" />
+        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="279" />
+        <source>Extent</source>
+        <translation>Покрытие</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/build_input.py" line="280" />
+        <source>The extent as a rectangle to use when building the query.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
+        <source>Fetch the OSM data that match the request.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
+        <source>Output file</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
+        <source>Path where the file will be download.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
+        <source>Output points</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
+        <source>Output lines</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
+        <source>Output multilinestrings</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
+        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
+        <source>Output multipolygons</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
+        <source>Download OSM data from a raw query</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
+        <source>Download OSM data from a not spatial query</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
+        <source>Download OSM data from query in an area</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
+        <source>Download OSM data from a query around an area</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
+        <source>Download OSM data from a query in an extent</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
+        <source>Decorate a layer from OSM</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
+        <source>Advanced</source>
+        <translation>Дополнительные настройки</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
+        <source>Decorate the layer as an QuickOSM output.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
+        <source>Layer</source>
+        <translation>Слой</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
+        <source>Output layer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/process.py" line="165" />
+        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
+        <source>© OpenStreetMap contributors</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
+        <source>Query as encoded URL</source>
+        <translation>Запрос в формате закодированного URL</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
+        <source>Raw query as OQL</source>
+        <translation>Необработанный запрос в формате OQL</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
+        <source>Build query by attribute only</source>
+        <translation>Построить запрос только на аттрибуте</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
+        <source>Build query inside an area</source>
+        <translation>Построить запрос внутри зоны</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
+        <source>Build query around an area</source>
+        <translation>Построить запрос вокруг зоны</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
+        <source>Build query inside an extent</source>
+        <translation>Построить запрос внутри покрытия</translation>
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
+        <source>The extension can be a OSM or PBF file.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
+        <source>OSM configuration</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
+        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
+        <source>Output other relations</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
+        <source>Build raw query</source>
+        <translation>Сконструировать необработанный запрос</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="51" />
+        <source>Select an OSM/PBF file</source>
+        <translation>Выберите OSM/PBF файл</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="57" />
+        <source>Select OSM conf file</source>
+        <translation>Выбрать файл конфигурации OSM</translation>
+    </message>
+    <message>
+        <location filename="../ui/osm_file_panel.py" line="222" />
+        <location filename="../ui/osm_file_panel.py" line="210" />
+        <source>Successful query</source>
+        <translation>Успешный запрос</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="81" />
+        <location filename="../ui/map_preset_panel.py" line="60" />
+        <location filename="../ui/query_panel.py" line="49" />
+        <source>Canvas Extent</source>
+        <translation>Покрывать холст</translation>
+    </message>
+    <message>
+        <location filename="../ui/quick_query_panel.py" line="82" />
+        <location filename="../ui/map_preset_panel.py" line="61" />
+        <location filename="../ui/query_panel.py" line="50" />
+        <source>Layer Extent</source>
+        <translation>Покрывать слой</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="119" />
+        <location filename="../ui/dialog.py" line="167" />
+        <source>Reload the query in a new file</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="244" />
+        <source>A critical error occurred, this is the traceback:</source>
+        <translation>Произошла критическая ошибка, вот отчет:</translation>
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="251" />
+        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="298" />
+        <source>Open log panel</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/dialog.py" line="302" />
+        <source>More details</source>
+        <translation>Больше деталей</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="45" />
+        <source>Query on all keys</source>
+        <translation>Запрос на все ключи</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="46" />
+        <source>Query on all values</source>
+        <translation>Запрос на все значения</translation>
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="94" />
+        <source>Not mandatory. Ex: bakery</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="128" />
+        <source>Add a line below.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="132" />
+        <source>Remove the line.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="143" />
+        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="160" />
+        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/custom_table.py" line="181" />
+        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="172" />
+        <source>Successful query, {} layer(s) has been loaded.</source>
+        <translation>Успешный запрос, слой/слои {} загружены. </translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="176" />
+        <source>No result</source>
+        <translation>Нет результата</translation>
+    </message>
+    <message>
+        <location filename="../ui/base_overpass_panel.py" line="178" />
+        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
         <location filename="../ui/edit_preset.py" line="55" />
         <source>Add a new query to the map preset</source>
         <translation type="unfinished" />
@@ -116,16 +513,6 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../quick_osm_processing/build_input.py" line="100" />
-        <location filename="../core/utilities/query_saved.py" line="251" />
-        <location filename="../core/utilities/query_saved.py" line="229" />
-        <location filename="../core/utilities/query_saved.py" line="179" />
-        <location filename="../ui/edit_preset.py" line="303" />
-        <location filename="../ui/edit_preset.py" line="258" />
-        <source>Query</source>
-        <translation>Запрос</translation>
-    </message>
-    <message>
         <location filename="../ui/edit_preset.py" line="283" />
         <source>Confirm query deletion</source>
         <translation type="unfinished" />
@@ -146,37 +533,6 @@
         <translation>Новое имя:</translation>
     </message>
     <message>
-        <location filename="../ui/base_overpass_panel.py" line="172" />
-        <source>Successful query, {} layer(s) has been loaded.</source>
-        <translation>Успешный запрос, слой/слои {} загружены. </translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="176" />
-        <source>No result</source>
-        <translation>Нет результата</translation>
-    </message>
-    <message>
-        <location filename="../ui/base_overpass_panel.py" line="178" />
-        <source>Successful query, but no OSM data matched the Overpass query on this Overpass server.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="51" />
-        <source>Select an OSM/PBF file</source>
-        <translation>Выберите OSM/PBF файл</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="57" />
-        <source>Select OSM conf file</source>
-        <translation>Выбрать файл конфигурации OSM</translation>
-    </message>
-    <message>
-        <location filename="../ui/osm_file_panel.py" line="222" />
-        <location filename="../ui/osm_file_panel.py" line="210" />
-        <source>Successful query</source>
-        <translation>Успешный запрос</translation>
-    </message>
-    <message>
         <location filename="../ui/quick_query_panel.py" line="79" />
         <location filename="../ui/map_preset_panel.py" line="58" />
         <source>In</source>
@@ -187,20 +543,6 @@
         <location filename="../ui/map_preset_panel.py" line="59" />
         <source>Around</source>
         <translation>Вокруг</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="49" />
-        <location filename="../ui/quick_query_panel.py" line="81" />
-        <location filename="../ui/map_preset_panel.py" line="60" />
-        <source>Canvas Extent</source>
-        <translation>Покрывать холст</translation>
-    </message>
-    <message>
-        <location filename="../ui/query_panel.py" line="50" />
-        <location filename="../ui/quick_query_panel.py" line="82" />
-        <location filename="../ui/map_preset_panel.py" line="61" />
-        <source>Layer Extent</source>
-        <translation>Покрывать слой</translation>
     </message>
     <message>
         <location filename="../ui/quick_query_panel.py" line="83" />
@@ -236,37 +578,6 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../ui/base_processing_panel.py" line="76" />
-        <source>Select a directory</source>
-        <translation>Выбрать каталог</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="119" />
-        <location filename="../ui/dialog.py" line="167" />
-        <source>Reload the query in a new file</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="244" />
-        <source>A critical error occurred, this is the traceback:</source>
-        <translation>Произошла критическая ошибка, вот отчет:</translation>
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="251" />
-        <source>Error in the QGIS log window, then the QuickOSM panel, copy/paste it and please report it, if you know how to copy/paste QGIS logs. Please check pinned tickets first.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="298" />
-        <source>Open log panel</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/dialog.py" line="302" />
-        <source>More details</source>
-        <translation>Больше деталей</translation>
-    </message>
-    <message>
         <location filename="../ui/configuration_panel.py" line="52" />
         <source>Add a new server in the list</source>
         <translation type="unfinished" />
@@ -294,46 +605,6 @@
     <message>
         <location filename="../ui/configuration_panel.py" line="182" />
         <source>Please select a server from the list.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="45" />
-        <source>Query on all keys</source>
-        <translation>Запрос на все ключи</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="46" />
-        <source>Query on all values</source>
-        <translation>Запрос на все значения</translation>
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="94" />
-        <source>Not mandatory. Ex: bakery</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="128" />
-        <source>Add a line below.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="132" />
-        <source>Remove the line.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="143" />
-        <source>Set the type of multi-request. "And" verify both conditions. "Or" verify either of the conditions.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="160" />
-        <source>An OSM key to fetch. If empty, all keys will be fetched.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../ui/custom_table.py" line="181" />
-        <source>An OSM value to fetch. If empty, all values will be fetched.</source>
         <translation type="unfinished" />
     </message>
     <message>
@@ -372,9 +643,149 @@
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../tools/custom_logging.py" line="57" />
-        <source>Due to memory limitations on this machine, the plugin {} can not handle the full log</source>
+        <location filename="../ui/base_processing_panel.py" line="76" />
+        <source>Select a directory</source>
+        <translation>Выбрать каталог</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="36" />
+        <source>OpenStreetMap Browser</source>
+        <translation>Браузер OpenStreetMap</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="62" />
+        <source>User default editor</source>
+        <translation>Пользовательский редактор по умолчанию</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="104" />
+        <source>Sketchline</source>
+        <translation>Эскизная линия</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="155" />
+        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
+        <translation>Извините, поле '{fieldname}' пустое для этого объекта </translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="192" />
+        <source>The JOSM remote seems to be disabled.</source>
+        <translation>Удаленное управление JOSM, возможно, отключено.</translation>
+    </message>
+    <message>
+        <location filename="../core/actions.py" line="218" />
+        <source>Sorry, this field is empty for this entity.</source>
+        <translation>К сожалению, это поле пустое для этого объекта.</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="233" />
+        <source>Prepare outputs</source>
+        <translation>Подготовка результата</translation>
+    </message>
+    <message>
+        <location filename="../core/process.py" line="238" />
+        <source>Downloading data from Overpass {server_name}</source>
+        <translation>Скачивание данных с Overpass {server_name}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="46" />
+        <source>Bad request OverpassAPI.</source>
+        <translation>Ошибочный запрос OverpassAPI</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="58" />
+        <source>OverpassAPI timeout, try again later or a smaller query.</source>
+        <translation>Ошибка длительности запроса OverpassAPI, попробуйте снова позже или постройте запрос поменьше.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="67" />
+        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
         <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="77" />
+        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
+        <translation>OverpassAPI исрасходовал память, попробуйте другой запрос или зону поменьше.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="78" />
+        <source>The server would need more or less {number} {unit} of RAM.</source>
+        <translation>Серверу необходимо больше или меньше {number} {unit} ОЗУ.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="88" />
+        <source>Overpass error: {message}</source>
+        <translation>Ошибка Overpass: {message}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="109" />
+        <source>Error while building the query</source>
+        <translation>Ошибка при построении запроса</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="119" />
+        <source>The query is not supported by the plugin because of : {key}</source>
+        <translation>Запрос не поддерживается плагином из-за : {key}</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="137" />
+        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="152" />
+        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
+        <translation>Для OSM {} не найдена зона с именем "{place_name}".</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="156" />
+        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="172" />
+        <source>The file does not exist.</source>
+        <translation>Файл не существует.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="183" />
+        <source>The output directory does not exist.</source>
+        <translation>Результирующий каталог не существует.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="192" />
+        <source>The output file already exist, set a prefix.</source>
+        <translation>Результирующий файл уже существует, добавьте префикс.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="205" />
+        <source>The layer combobox is empty.</source>
+        <translation>Не выбран слой.</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="214" />
+        <source>A parameter is missing :</source>
+        <translation>Отсутствует параметр :</translation>
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="224" />
+        <source>None of the preset is selected. You can't run nothing.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="232" />
+        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="245" />
+        <source>No OSM objects selected. Please select one.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../core/exceptions.py" line="254" />
+        <source>No outputs selected. Please select one.</source>
+        <translation>Не выбраны результаты. Пожалуйста, выберите один.</translation>
     </message>
     <message>
         <location filename="../core/query_factory.py" line="26" />
@@ -503,136 +914,6 @@
         <translation>Покрытие холста или слоя</translation>
     </message>
     <message>
-        <location filename="../core/actions.py" line="36" />
-        <source>OpenStreetMap Browser</source>
-        <translation>Браузер OpenStreetMap</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="62" />
-        <source>User default editor</source>
-        <translation>Пользовательский редактор по умолчанию</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="104" />
-        <source>Sketchline</source>
-        <translation>Эскизная линия</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="155" />
-        <source>Sorry, the field '{fieldname}' is empty for this entity.</source>
-        <translation>Извините, поле '{fieldname}' пустое для этого объекта </translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="192" />
-        <source>The JOSM remote seems to be disabled.</source>
-        <translation>Удаленное управление JOSM, возможно, отключено.</translation>
-    </message>
-    <message>
-        <location filename="../core/actions.py" line="218" />
-        <source>Sorry, this field is empty for this entity.</source>
-        <translation>К сожалению, это поле пустое для этого объекта.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="46" />
-        <source>Bad request OverpassAPI.</source>
-        <translation>Ошибочный запрос OverpassAPI</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="58" />
-        <source>OverpassAPI timeout, try again later or a smaller query.</source>
-        <translation>Ошибка длительности запроса OverpassAPI, попробуйте снова позже или постройте запрос поменьше.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="67" />
-        <source>OverpassAPI has received too many requests, try again later or a smaller query.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="77" />
-        <source>OverpassAPI is out of memory, try another query or a smaller area.</source>
-        <translation>OverpassAPI исрасходовал память, попробуйте другой запрос или зону поменьше.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="78" />
-        <source>The server would need more or less {number} {unit} of RAM.</source>
-        <translation>Серверу необходимо больше или меньше {number} {unit} ОЗУ.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="88" />
-        <source>Overpass error: {message}</source>
-        <translation>Ошибка Overpass: {message}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="109" />
-        <source>Error while building the query</source>
-        <translation>Ошибка при построении запроса</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="119" />
-        <source>The query is not supported by the plugin because of : {key}</source>
-        <translation>Запрос не поддерживается плагином из-за : {key}</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="137" />
-        <source>Nominatim hasn't found any data for an area called "{place_name}".</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="152" />
-        <source>No named area found for OSM {osm_type} called "{place_name}".</source>
-        <translation>Для OSM {} не найдена зона с именем "{place_name}".</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="156" />
-        <source>No OSM polygon (relation) has been found, you should try the "Around" query which will search for other OSM type.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="172" />
-        <source>The file does not exist.</source>
-        <translation>Файл не существует.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="183" />
-        <source>The output directory does not exist.</source>
-        <translation>Результирующий каталог не существует.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="192" />
-        <source>The output file already exist, set a prefix.</source>
-        <translation>Результирующий файл уже существует, добавьте префикс.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="205" />
-        <source>The layer combobox is empty.</source>
-        <translation>Не выбран слой.</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="214" />
-        <source>A parameter is missing :</source>
-        <translation>Отсутствует параметр :</translation>
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="224" />
-        <source>None of the preset is selected. You can't run nothing.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="232" />
-        <source>No selected features have been found in the layer. Please select some features or uncheck the option.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="245" />
-        <source>No OSM objects selected. Please select one.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/exceptions.py" line="254" />
-        <source>No outputs selected. Please select one.</source>
-        <translation>Не выбраны результаты. Пожалуйста, выберите один.</translation>
-    </message>
-    <message>
         <location filename="../core/query_preparation.py" line="142" />
         <location filename="../core/query_preparation.py" line="121" />
         <source>Missing extent parameter.</source>
@@ -647,22 +928,6 @@
         <location filename="../core/query_preparation.py" line="226" />
         <source>WKT detected for "geocodeCoords".</source>
         <translation>Обнаружен WKT для "geocodeCoords"</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="97" />
-        <location filename="../core/process.py" line="165" />
-        <source>© OpenStreetMap contributors</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../core/process.py" line="233" />
-        <source>Prepare outputs</source>
-        <translation>Подготовка результата</translation>
-    </message>
-    <message>
-        <location filename="../core/process.py" line="238" />
-        <source>Downloading data from Overpass {server_name}</source>
-        <translation>Скачивание данных с Overpass {server_name}</translation>
     </message>
     <message>
         <location filename="../core/utilities/tools.py" line="92" />
@@ -688,271 +953,6 @@
         <location filename="../core/parser/osm_parser.py" line="124" />
         <source>Parsing layer : {layer}</source>
         <translation>Считывается слой : {layer}</translation>
-    </message>
-    <message>
-        <location filename="../definitions/osm.py" line="88" />
-        <source>And</source>
-        <translation>И</translation>
-    </message>
-    <message>
-        <location filename="../definitions/osm.py" line="91" />
-        <source>Or</source>
-        <translation>Или</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="73" />
-        <source>Fetch the OSM data that match the request.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="90" />
-        <source>Output file</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="67" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="93" />
-        <source>Path where the file will be download.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="90" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="100" />
-        <source>Output points</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="95" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="105" />
-        <source>Output lines</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="101" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="111" />
-        <source>Output multilinestrings</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="108" />
-        <location filename="../quick_osm_processing/quickosm_process.py" line="118" />
-        <source>Output multipolygons</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="220" />
-        <source>Download OSM data from a raw query</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="265" />
-        <source>Download OSM data from a not spatial query</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="311" />
-        <source>Download OSM data from query in an area</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="358" />
-        <source>Download OSM data from a query around an area</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/quickosm_process.py" line="406" />
-        <source>Download OSM data from a query in an extent</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="51" />
-        <source>Timeout</source>
-        <translation>Время на запрос</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="54" />
-        <source>The timeout to use for the Overpass API.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="60" />
-        <source>Overpass server</source>
-        <translation>Сервер Overpass</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="63" />
-        <source>The Overpass API server to use to build the encoded URL.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="102" />
-        <source>A XML or OQL query to be send to the Overpass API. It can contains some {{}} tokens.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="114" />
-        <source>Extent, if "{{bbox}}" in the query</source>
-        <translation>Покрывать, если "{{bbox}}" в запросе</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="119" />
-        <source>If the query has a {{bbox}} token, this extent will be used for replacement.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="126" />
-        <source>Area (if {{geocodeArea}} in the query)</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="129" />
-        <source>If the query has a {{geocodeArea}} token, this place will be used.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="160" />
-        <source>Key, default to all keys</source>
-        <translation>Ключ по умолчанию для всех ключей</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="162" />
-        <source>The OSM key to use. It can be empty and it will default to all keys. Multiple keys can be ask by adding the separator ',' between each key. In this case make sure the number of keys match the number of values</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="172" />
-        <source>Value, default to all values</source>
-        <translation>Значение по умолчанию для всех значений</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="174" />
-        <source>The OSM value to use. It can be empty and it will default to all values.Multiple values can be ask by adding the separator ',' between each value. In this case make sure the number of values match the number of keys</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="185" />
-        <source>Operator types to combine multiple keys and values with</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="190" />
-        <source>The logical operators used to combine keys and values, if there are multiple.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="218" />
-        <source>Inside the area</source>
-        <translation>Внутри зоны</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="219" />
-        <source>The name of the area. This will make a first query to the Nominatim API to fetch the OSM ID.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="247" />
-        <source>Distance (meters)</source>
-        <translation>Расстояние (в метрах)</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="249" />
-        <source>The distance to use when doing the buffering around the named area. The distance must be in meters.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="279" />
-        <source>Extent</source>
-        <translation>Покрытие</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/build_input.py" line="280" />
-        <source>The extent as a rectangle to use when building the query.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="43" />
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="21" />
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="49" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="36" />
-        <source>Advanced</source>
-        <translation>Дополнительные настройки</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="51" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="57" />
-        <source>Query as encoded URL</source>
-        <translation>Запрос в формате закодированного URL</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="54" />
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="60" />
-        <source>Raw query as OQL</source>
-        <translation>Необработанный запрос в формате OQL</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="109" />
-        <source>Build query by attribute only</source>
-        <translation>Построить запрос только на аттрибуте</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="129" />
-        <source>Build query inside an area</source>
-        <translation>Построить запрос внутри зоны</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="149" />
-        <source>Build query around an area</source>
-        <translation>Построить запрос вокруг зоны</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/build_query.py" line="169" />
-        <source>Build query inside an extent</source>
-        <translation>Построить запрос внутри покрытия</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="44" />
-        <source>Decorate a layer from OSM</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="58" />
-        <source>Decorate the layer as an QuickOSM output.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="66" />
-        <source>Layer</source>
-        <translation>Слой</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/decorate_output.py" line="73" />
-        <source>Output layer</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/raw_query.py" line="36" />
-        <source>Build raw query</source>
-        <translation>Сконструировать необработанный запрос</translation>
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="74" />
-        <source>The extension can be a OSM or PBF file.</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="79" />
-        <source>OSM configuration</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="81" />
-        <source>The OGR OSM configuration file. This file is used to customize the import process about OSM tags. You should read the OGR documentation {url}</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../quick_osm_processing/advanced/open_osm_file.py" line="115" />
-        <source>Output other relations</source>
-        <translation type="unfinished" />
     </message>
 </context><context>
     <name>BuildQueryBasedAlgorithm</name>
