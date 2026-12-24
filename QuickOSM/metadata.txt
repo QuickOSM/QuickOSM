@@ -2,8 +2,15 @@
 name=QuickOSM
 qgisMinimumVersion=3.44
 qgisMaximumVersion=4.99
-description=Download OSM data thanks to the Overpass API. You can also open local OSM or PBF files. A special parser, on top of OGR, is used to let you see all OSM keys available.
-about=Execute customs Overpass queries in QGIS to get OSM data.
+description=Download OpenStreetMap data with the Overpass API
+about=QuickOSM lets you build and run Overpass API queries directly in QGIS to fetch OSM data.
+    Features:
+    - Simple key/value queries around a place, in a layer extent or in the canvas extent
+    - Ready-made map presets such as hiking
+    - Custom Overpass queries in OQL or XML, with template tokens ({{bbox}}, {{geocodeArea}}…)
+    - Processing algorithms, usable in the graphical modeler and in Python
+    - Open local .osm/.pbf files with a parser that exposes every OSM key as a field
+    - Open the current extent to JOSM for quick editing of OSM data
 author=Etienne Trimaille
 email=gustrimaille@yahoo.fr
 hasProcessingProvider=yes
