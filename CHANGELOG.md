@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+* Preserve OSM tags with conflicting field names when exporting to GeoPackage, #554
+
 ## 2.6.1 - 2026-12-17
 
 * Fix a crash of QGIS during the Nominatim lookup of the "In" and "Around" queries, #573
