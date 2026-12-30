@@ -4,9 +4,22 @@ import unittest
 
 from qgis.core import Qgis
 
-from QuickOSM.core.parser.osm_parser import OsmParser
+from QuickOSM.core.parser.osm_parser import OsmParser, _geopackage_fields
 from QuickOSM.definitions.format import Format
 from tests.definitions import data_path
+
+
+def test_geopackage_field_mapping():
+    """Reserve existing suffixes and preserve the input expressions and names."""
+    names = ['FID', 'fId_2', 'geom', 'GEOM_2', 'École', 'école', 'ÉCOLE', 'name']
+    fields = [{'name': name, 'expression': f'"{name}"', 'type': 10} for name in names]
+    expected = ['FID_3', 'fId_2', 'geom_3', 'GEOM_2', 'École', 'école', 'ÉCOLE_2', 'name']
+
+    result = _geopackage_fields(fields)
+
+    assert [field['name'] for field in fields] == names
+    assert [field['name'] for field in result] == expected
+    assert [field['expression'] for field in result] == [f'"{name}"' for name in names]
 
 
 def test_geopackage_field_conflicts(tmp_path):
