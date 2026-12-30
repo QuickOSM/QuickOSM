@@ -1,6 +1,7 @@
 """OSM Parser file."""
 
 import logging
+import string
 
 from os.path import basename, dirname, isfile, join, realpath
 from typing import List
@@ -23,6 +24,28 @@ from QuickOSM.definitions.osm import WHITE_LIST, Osm_Layers
 from QuickOSM.tools.i18n import translate
 
 LOGGER = logging.getLogger('QuickOSM')
+
+
+def _geopackage_fields(fields_mapping):
+    """Keep source expressions intact and suffix conflicting output names."""
+    # SQLite ignores case for ASCII letters only. Reserve original names
+    # before assigning suffixes so a tag like todo_2 keeps its name.
+    lowercase = str.maketrans(string.ascii_uppercase, string.ascii_lowercase)
+    original = {field['name'].translate(lowercase) for field in fields_mapping}
+    used = {'fid', 'geom'}
+    result = []
+    for field in fields_mapping:
+        name = field['name']
+        key = name.translate(lowercase)
+        if key in used:
+            suffix = 2
+            while f'{key}_{suffix}' in original or f'{key}_{suffix}' in used:
+                suffix += 1
+            name = f'{name}_{suffix}'
+            key = f'{key}_{suffix}'
+        used.add(key)
+        result.append({**field, 'name': name})
+    return result
 
 
 class OsmParser(QObject):
@@ -319,6 +342,9 @@ class OsmParser(QObject):
                         fields_mapping.append(
                             {'expression': '"' + name + '"', 'length': 0, 'name': name, 'precision': 0, 'type': 10}
                         )
+
+                if self.__output_dir and self.__output_format == Format.GeoPackage:
+                    fields_mapping = _geopackage_fields(fields_mapping)
 
                 layers[layer]['vector_layer'] = processing.run(
                     'native:refactorfields',
